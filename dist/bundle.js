@@ -2642,6 +2642,15 @@ class AuthManager {
     }
   }
 
+         static isReadOnlyUnit()          {
+    if (!this.isAuthenticated()) return false;
+    return isReadOnlyReportUnit(this.getLoggedInUnit());
+  }
+
+         static canEdit()          {
+    return this.isAuthenticated() && !this.isReadOnlyUnit();
+  }
+
          static getRemainingLockoutSeconds()         {
     let until = this.lockedUntil;
     try {
@@ -2868,12 +2877,14 @@ class AuthWidget {
     if (!this.wrapperEl) return;
 
     const isAuthed = AuthManager.isAuthenticated();
+    const loggedUnit = AuthManager.getLoggedInUnit();
+    const isReadOnly = AuthManager.isReadOnlyUnit();
     const lockSec = AuthManager.getRemainingLockoutSeconds();
     const isLocked = lockSec > 0;
 
     this.wrapperEl.innerHTML = `
       <!-- Floating Tab Button on Right Middle -->
-      <button id="wan-btn-auth-toggle" class="wan-auth-toggle-tab ${isAuthed ? 'is-authed' : ''}" title="${isAuthed ? 'Quản trị viên (Đã xác thực mã)' : 'Đăng nhập mã quản trị'}">
+      <button id="wan-btn-auth-toggle" class="wan-auth-toggle-tab ${isAuthed ? 'is-authed' : ''}" title="${isAuthed ? (isReadOnly ? `${loggedUnit} (Chế độ chỉ xem)` : `${loggedUnit} (Đã xác thực)`) : 'Đăng nhập mã quản trị'}">
         <svg class="wan-auth-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           ${
             isAuthed
@@ -2906,9 +2917,13 @@ class AuthWidget {
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"/>
                 </svg>
-                <span>Đơn vị: ${AuthManager.getLoggedInUnit()}</span>
+                <span>Đơn vị: ${loggedUnit}</span>
               </div>
-              <p class="wan-auth-desc">Bạn có quyền nhập và chỉnh sửa dữ liệu tại bảng <strong>Triển khai thực tế</strong>.</p>
+              ${
+                isReadOnly
+                  ? `<p class="wan-auth-desc">Tài khoản đang ở chế độ <strong>Chỉ xem</strong> (không có quyền nhập và chỉnh sửa dữ liệu).</p>`
+                  : `<p class="wan-auth-desc">Bạn có quyền nhập và chỉnh sửa dữ liệu tại bảng <strong>Triển khai thực tế</strong>.</p>`
+              }
               <button id="btn-auth-logout" class="wan-btn-auth-action danger">Đăng xuất</button>
             </div>
           `
@@ -6669,7 +6684,9 @@ class WanApp {
     inspector.classList.remove('hidden');
 
     if (v) {
-      const isAuthed = AuthManager.isAuthenticated();
+      const isAuthed = AuthManager.canEdit();
+      const isReadOnlyUser = AuthManager.isReadOnlyUnit();
+      const loggedUnit = AuthManager.getLoggedInUnit();
       // Find nearby elements within 280px
       const cx = v.x + v.width / 2;
       const cy = v.y + v.height / 2;
@@ -6790,8 +6807,10 @@ class WanApp {
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   <span>Chế độ chỉ xem (Khóa chỉnh sửa)</span>
                 </div>
-                <p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa tên, phân loại, thông số kỹ thuật và màu sắc của phần tử này.</p>
-                <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>
+                ${isReadOnlyUser
+                  ? `<p class="wan-auth-lock-desc">Tài khoản <strong>${escapeHtml(loggedUnit)}</strong> chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.</p>`
+                  : `<p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa tên, phân loại, thông số kỹ thuật và màu sắc của phần tử này.</p>
+                <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>`}
               </div>
               <div class="wan-inspector-actions">
                 <button id="btn-focus-selected" class="wan-tool-btn wan-btn-primary" style="width: 100%;">Phóng tới phần tử</button>
@@ -6927,7 +6946,9 @@ class WanApp {
         });
       });
     } else if (e) {
-      const isAuthed = AuthManager.isAuthenticated();
+      const isAuthed = AuthManager.canEdit();
+      const isReadOnlyUser = AuthManager.isReadOnlyUnit();
+      const loggedUnit = AuthManager.getLoggedInUnit();
       const lengthPx = Math.round(Math.hypot(e.targetX - e.sourceX, e.targetY - e.sourceY));
       inspector.innerHTML = `
         <div class="wan-inspector-header">
@@ -7019,8 +7040,10 @@ class WanApp {
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   <span>Chế độ chỉ xem (Khóa chỉnh sửa)</span>
                 </div>
-                <p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa nhãn, loại cáp, thông số kỹ thuật và màu sắc tuyến kết nối.</p>
-                <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>
+                ${isReadOnlyUser
+                  ? `<p class="wan-auth-lock-desc">Tài khoản <strong>${escapeHtml(loggedUnit)}</strong> chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.</p>`
+                  : `<p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa nhãn, loại cáp, thông số kỹ thuật và màu sắc tuyến kết nối.</p>
+                <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>`}
               </div>
               <div class="wan-inspector-actions">
                 <button id="btn-focus-selected" class="wan-tool-btn wan-btn-primary" style="width: 100%;">Phóng tới tuyến cáp</button>
@@ -7142,7 +7165,7 @@ class WanApp {
       : `${CATEGORY_LABELS[e?.category || '']} • ${REGION_LABELS[e?.region || 'all']}`;
 
     const param = v ? v.parameter : e?.parameter;
-    const isAuthed = AuthManager.isAuthenticated();
+    const isAuthed = AuthManager.canEdit();
 
     this.tooltipEl.innerHTML = `
       <div class="wan-tooltip-title">

@@ -422,6 +422,19 @@ const server = http.createServer((req, res) => {
       return;
     }
 
+    // Chặn quyền chỉnh sửa /api/infor đối với 4 đơn vị chỉ xem
+    let inforTokenUnit = '';
+    try {
+      const [payloadB64] = token.split('.');
+      const parsed = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf-8'));
+      inforTokenUnit = String(parsed?.unit || '').trim();
+    } catch {}
+    if (READ_ONLY_REPORT_UNITS.has(inforTokenUnit)) {
+      res.writeHead(403, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ error: 'Đơn vị này chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.' }));
+      return;
+    }
+
     if (req.method === 'POST') {
       let body = '';
       req.on('data', (chunk) => {

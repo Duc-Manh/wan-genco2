@@ -1,3 +1,5 @@
+import { isReadOnlyReportUnit } from '../data/baocaoData.ts';
+
 export const AUTH_STORAGE_KEY = 'wan_admin_session_v3';
 
 export const UNIT_CREDENTIALS: Record<string, string> = {
@@ -73,6 +75,15 @@ export class AuthManager {
     } catch {
       return 'EVNGENCO2';
     }
+  }
+
+  public static isReadOnlyUnit(): boolean {
+    if (!this.isAuthenticated()) return false;
+    return isReadOnlyReportUnit(this.getLoggedInUnit());
+  }
+
+  public static canEdit(): boolean {
+    return this.isAuthenticated() && !this.isReadOnlyUnit();
   }
 
   public static getRemainingLockoutSeconds(): number {
@@ -302,12 +313,14 @@ export class AuthWidget {
     if (!this.wrapperEl) return;
 
     const isAuthed = AuthManager.isAuthenticated();
+    const loggedUnit = AuthManager.getLoggedInUnit();
+    const isReadOnly = AuthManager.isReadOnlyUnit();
     const lockSec = AuthManager.getRemainingLockoutSeconds();
     const isLocked = lockSec > 0;
 
     this.wrapperEl.innerHTML = `
       <!-- Floating Tab Button on Right Middle -->
-      <button id="wan-btn-auth-toggle" class="wan-auth-toggle-tab ${isAuthed ? 'is-authed' : ''}" title="${isAuthed ? 'Quản trị viên (Đã xác thực mã)' : 'Đăng nhập mã quản trị'}">
+      <button id="wan-btn-auth-toggle" class="wan-auth-toggle-tab ${isAuthed ? 'is-authed' : ''}" title="${isAuthed ? (isReadOnly ? `${loggedUnit} (Chế độ chỉ xem)` : `${loggedUnit} (Đã xác thực)`) : 'Đăng nhập mã quản trị'}">
         <svg class="wan-auth-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           ${
             isAuthed
@@ -340,9 +353,13 @@ export class AuthWidget {
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"/>
                 </svg>
-                <span>Đơn vị: ${AuthManager.getLoggedInUnit()}</span>
+                <span>Đơn vị: ${loggedUnit}</span>
               </div>
-              <p class="wan-auth-desc">Bạn có quyền nhập và chỉnh sửa dữ liệu tại bảng <strong>Triển khai thực tế</strong>.</p>
+              ${
+                isReadOnly
+                  ? `<p class="wan-auth-desc">Tài khoản đang ở chế độ <strong>Chỉ xem</strong> (không có quyền nhập và chỉnh sửa dữ liệu).</p>`
+                  : `<p class="wan-auth-desc">Bạn có quyền nhập và chỉnh sửa dữ liệu tại bảng <strong>Triển khai thực tế</strong>.</p>`
+              }
               <button id="btn-auth-logout" class="wan-btn-auth-action danger">Đăng xuất</button>
             </div>
           `

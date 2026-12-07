@@ -1960,7 +1960,9 @@ export class WanApp {
     inspector.classList.remove('hidden');
 
     if (v) {
-      const isAuthed = AuthManager.isAuthenticated();
+      const isAuthed = AuthManager.canEdit();
+      const isReadOnlyUser = AuthManager.isReadOnlyUnit();
+      const loggedUnit = AuthManager.getLoggedInUnit();
       // Find nearby elements within 280px
       const cx = v.x + v.width / 2;
       const cy = v.y + v.height / 2;
@@ -2081,8 +2083,10 @@ export class WanApp {
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   <span>Chế độ chỉ xem (Khóa chỉnh sửa)</span>
                 </div>
-                <p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa tên, phân loại, thông số kỹ thuật và màu sắc của phần tử này.</p>
-                <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>
+                ${isReadOnlyUser
+                  ? `<p class="wan-auth-lock-desc">Tài khoản <strong>${escapeHtml(loggedUnit)}</strong> chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.</p>`
+                  : `<p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa tên, phân loại, thông số kỹ thuật và màu sắc của phần tử này.</p>
+                <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>`}
               </div>
               <div class="wan-inspector-actions">
                 <button id="btn-focus-selected" class="wan-tool-btn wan-btn-primary" style="width: 100%;">Phóng tới phần tử</button>
@@ -2218,7 +2222,9 @@ export class WanApp {
         });
       });
     } else if (e) {
-      const isAuthed = AuthManager.isAuthenticated();
+      const isAuthed = AuthManager.canEdit();
+      const isReadOnlyUser = AuthManager.isReadOnlyUnit();
+      const loggedUnit = AuthManager.getLoggedInUnit();
       const lengthPx = Math.round(Math.hypot(e.targetX - e.sourceX, e.targetY - e.sourceY));
       inspector.innerHTML = `
         <div class="wan-inspector-header">
@@ -2310,8 +2316,10 @@ export class WanApp {
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   <span>Chế độ chỉ xem (Khóa chỉnh sửa)</span>
                 </div>
-                <p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa nhãn, loại cáp, thông số kỹ thuật và màu sắc tuyến kết nối.</p>
-                <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>
+                ${isReadOnlyUser
+                  ? `<p class="wan-auth-lock-desc">Tài khoản <strong>${escapeHtml(loggedUnit)}</strong> chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.</p>`
+                  : `<p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa nhãn, loại cáp, thông số kỹ thuật và màu sắc tuyến kết nối.</p>
+                <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>`}
               </div>
               <div class="wan-inspector-actions">
                 <button id="btn-focus-selected" class="wan-tool-btn wan-btn-primary" style="width: 100%;">Phóng tới tuyến cáp</button>
@@ -2433,7 +2441,7 @@ export class WanApp {
       : `${CATEGORY_LABELS[e?.category || '']} • ${REGION_LABELS[e?.region || 'all']}`;
 
     const param = v ? v.parameter : e?.parameter;
-    const isAuthed = AuthManager.isAuthenticated();
+    const isAuthed = AuthManager.canEdit();
 
     this.tooltipEl.innerHTML = `
       <div class="wan-tooltip-title">
