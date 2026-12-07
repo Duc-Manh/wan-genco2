@@ -228,7 +228,12 @@ if __name__ == "__main__":
     rows_all = [item_to_row(it, i) for i, it in enumerate(all_items, start=1)]
     
     vertices_items = [it for it in all_items if str(it.get("type", "")).startswith("Thiết bị")]
-    rows_vertices = [item_to_row(it, i) for i, it in enumerate(vertices_items, start=1)]
+    headers_vertices = headers + ["Start", "End"]
+    widths_vertices = widths + [14, 14]
+    rows_vertices = [
+        item_to_row(it, i) + [it.get("start", ""), it.get("end", "")]
+        for i, it in enumerate(vertices_items, start=1)
+    ]
     
     edges_items = [it for it in all_items if str(it.get("type", "")).startswith("Tuyến cáp")]
     rows_edges = [item_to_row(it, i) for i, it in enumerate(edges_items, start=1)]
@@ -242,9 +247,9 @@ if __name__ == "__main__":
         },
         {
             "name": "ThietBi_Nut",
-            "headers": headers,
+            "headers": headers_vertices,
             "rows": rows_vertices,
-            "widths": widths
+            "widths": widths_vertices
         },
         {
             "name": "TuyenCap_KetNoi",

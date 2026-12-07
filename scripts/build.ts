@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import module from 'node:module';
+import { execFileSync } from 'node:child_process';
 
 const ROOT_DIR = process.cwd();
 const SRC_DIR = path.join(ROOT_DIR, 'src');
@@ -70,6 +71,16 @@ function buildStandaloneBundle(): void {
 
 const total = transpileDir(SRC_DIR, DIST_DIR);
 buildStandaloneBundle();
+
+// Sync Start/End schedule columns from infor.xlsx into data/infor.json before copying to dist
+const syncScript = path.join(ROOT_DIR, 'scripts', 'sync_infor_from_xlsx.py');
+if (fs.existsSync(syncScript) && fs.existsSync(path.join(ROOT_DIR, 'infor.xlsx'))) {
+  try {
+    execFileSync('python3', [syncScript], { cwd: ROOT_DIR, stdio: 'pipe' });
+  } catch (err) {
+    console.warn('Warning: could not sync infor.xlsx:', err);
+  }
+}
 
 // Ensure assets and root files are synced to dist
 if (fs.existsSync(path.join(ROOT_DIR, 'data'))) {

@@ -118,6 +118,8 @@ export interface WanVertex {
   category: DeviceCategory;
   region: RegionId;
   parameter?: string;
+  startDate?: string;
+  endDate?: string;
 }
 
 export interface WanEdge {

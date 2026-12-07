@@ -33,18 +33,30 @@ export default async function handler(req, res) {
     return res.status(200).end();
   }
 
-  // GET: Trả về danh sách thông tin phần tử (ưu tiên Cloud KV)
+  // GET: Trả về danh sách thông tin phần tử (ưu tiên Cloud KV, bổ sung Start/End từ infor.json nếu KV chưa có)
   if (req.method === 'GET') {
+    const initialItems = getInitialInforData();
     try {
       const kvData = await kvGet('wan_infor_data');
       if (Array.isArray(kvData) && kvData.length > 0) {
-        inMemoryItems = kvData;
+        const initMap = new Map(initialItems.map((it) => [String(it.id), it]));
+        const merged = kvData.map((it) => {
+          const base = initMap.get(String(it.id));
+          if (base && (it.start === undefined || it.end === undefined)) {
+            return {
+              ...it,
+              start: it.start ?? base.start ?? '',
+              end: it.end ?? base.end ?? '',
+            };
+          }
+          return it;
+        });
+        inMemoryItems = merged;
         return res.status(200).json(inMemoryItems);
       }
     } catch {}
 
-    const items = getInitialInforData();
-    return res.status(200).json(items);
+    return res.status(200).json(initialItems);
   }
 
   // POST: Cập nhật thông tin (bắt buộc xác thực Quản trị viên)
@@ -83,6 +95,8 @@ export default async function handler(req, res) {
           if (payload.x1 !== undefined) items[idx].x1 = payload.x1;
           if (payload.y1 !== undefined) items[idx].y1 = payload.y1;
           if (payload.notes !== undefined) items[idx].notes = payload.notes;
+          if (payload.start !== undefined) items[idx].start = String(payload.start);
+          if (payload.end !== undefined) items[idx].end = String(payload.end);
         }
         inMemoryItems = items;
       }

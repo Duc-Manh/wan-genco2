@@ -162,6 +162,11 @@ export class WanApp {
           showEdgeLabels = true;
           showMinimap = true;
 
+          actualProgressMode = false;
+          activeProgressIds = new Set        ();
+          activeProgressNodes              = [];
+          minimapProgressLayer                     = null;
+
           selectedId                = null;
           ganttModal             ;
           wanReport            ;
@@ -219,7 +224,7 @@ export class WanApp {
           if (edit.strokeWidth !== undefined) e.strokeWidth = edit.strokeWidth;
         }
       }
-    } catch {}
+    } catch { }
   }
 
           saveCustomEdit(id        , edit                   )       {
@@ -228,7 +233,7 @@ export class WanApp {
       const edits = JSON.parse(raw);
       edits[id] = { ...(edits[id] || {}), ...edit };
       localStorage.setItem('wan_custom_elements_v1', JSON.stringify(edits));
-    } catch {}
+    } catch { }
   }
 
           resetCustomEdit(id        )       {
@@ -245,7 +250,7 @@ export class WanApp {
       this.updateViewportTransform();
       this.renderInspector();
       this.renderSidebarContent();
-    } catch {}
+    } catch { }
   }
 
           async loadInforData()                {
@@ -271,6 +276,8 @@ export class WanApp {
           const it = itemMap.get(String(v.id));
           if (it) {
             if (it.parameter !== undefined && it.parameter !== '') v.parameter = it.parameter;
+            if (it.start !== undefined) v.startDate = String(it.start || '');
+            if (it.end !== undefined) v.endDate = String(it.end || '');
             if (it.categoryCode && CATEGORY_LABELS[it.categoryCode                  ]) {
               v.category = it.categoryCode                  ;
             }
@@ -299,6 +306,9 @@ export class WanApp {
         if (this.svgElement) {
           this.initDiagramSvg();
           this.updateViewportTransform();
+        }
+        if (this.actualProgressMode) {
+          this.recomputeActualProgress(false);
         }
         this.renderSidebarContent();
         if (this.selectedId) {
@@ -509,9 +519,9 @@ export class WanApp {
 
           <!-- Nội dung nhóm 1: Dự án WAN -->
           <div class="wan-project-pane" id="pane-project-wan">
-            <span class="wan-hint-text">Cuộn chuột để Phóng to/Thu nhỏ • Kéo chuột để Di chuyển • Nhấn vào Thiết bị/Tuyến cáp để xem và sửa</span>
             <div class="wan-subnav-group">
-              <button class="wan-subnav-item active" data-subnav="progress-tier3">Bảng tiến độ</button>
+              <button class="wan-subnav-item active" data-subnav="progress-tier3">Tiến độ cấp 3</button>
+              <button class="wan-subnav-item" data-subnav="actual-progress" id="btn-wan-actual-progress">Tiến độ thực tế theo văn bản 824/CV-ENSO</button>
               <button class="wan-subnav-item" data-subnav="deployment">Triển khai thực tế</button>
               <button class="wan-subnav-item" data-subnav="discussion">Góp ý thảo luận</button>
             </div>
@@ -521,7 +531,8 @@ export class WanApp {
           <div class="wan-project-pane" id="pane-project-atantt" style="display: none;">
             <span class="wan-hint-text">Dự án An toàn an ninh thông tin EVNGENCO2</span>
             <div class="wan-subnav-group">
-              <button class="wan-subnav-item active" data-subnav="atantt-progress">Bảng tiến độ</button>
+              <button class="wan-subnav-item active" data-subnav="atantt-progress">Tiến độ cấp 3</button>
+              <button class="wan-subnav-item" data-subnav="atantt-actual-progress">Tiến độ thực tế</button>
               <button class="wan-subnav-item" data-subnav="atantt-deployment">Triển khai thực tế</button>
               <button class="wan-subnav-item" data-subnav="atantt-discussion">Góp ý thảo luận</button>
             </div>
@@ -531,7 +542,8 @@ export class WanApp {
           <div class="wan-project-pane" id="pane-project-rmcc" style="display: none;">
             <span class="wan-hint-text">Dự án Trung tâm RMCC EVNGENCO2</span>
             <div class="wan-subnav-group">
-              <button class="wan-subnav-item active" data-subnav="rmcc-progress">Bảng tiến độ</button>
+              <button class="wan-subnav-item active" data-subnav="rmcc-progress">Tiến độ cấp 3</button>
+              <button class="wan-subnav-item" data-subnav="rmcc-actual-progress">Tiến độ thực tế</button>
               <button class="wan-subnav-item" data-subnav="rmcc-deployment">Triển khai thực tế</button>
               <button class="wan-subnav-item" data-subnav="rmcc-discussion">Góp ý thảo luận</button>
             </div>
@@ -540,6 +552,8 @@ export class WanApp {
 
         <!-- Hàng Danh mục Tài liệu & Hàng hoá thiết bị (Chia theo 3 Nhóm Dự Án) -->
         <nav class="wan-extra-bar" id="wan-extra-bar">
+          <span class="wan-hint-text">Cuộn chuột để Phóng to/Thu nhỏ • Kéo chuột để Di chuyển • Nhấn vào Thiết bị/Tuyến cáp để xem và sửa</span>
+
           <!-- Nhóm 1: Dự án WAN (Màu xanh lục) -->
           <div class="wan-extra-pane" id="pane-extra-wan">
             <div class="wan-extra-spacer"></div>
@@ -594,6 +608,9 @@ export class WanApp {
             </div>
           </div>
         </nav>
+
+        <!-- Thanh hiển thị danh sách tên các nút đang triển khai (Tiến độ thực tế - 1 hàng ngang) -->
+        <div class="wan-actual-progress-bar hidden" id="wan-actual-progress-bar"></div>
 
         <!-- Main Workspace Body -->
         <div class="wan-workspace">
@@ -704,6 +721,11 @@ export class WanApp {
       }
     }
 
+    const progressLayer = document.createElementNS(ns, 'g');
+    progressLayer.setAttribute('id', 'wan-minimap-progress-layer');
+    this.minimapSvg.appendChild(progressLayer);
+    this.minimapProgressLayer = progressLayer;
+
     const vpRect = document.createElementNS(ns, 'rect');
     vpRect.setAttribute('fill', 'rgba(37, 99, 235, 0.15)');
     vpRect.setAttribute('stroke', '#2563eb');
@@ -787,14 +809,26 @@ export class WanApp {
       });
     });
 
-    // Subnav items (Bảng tiến độ, Triển khai thực tế, Góp ý thảo luận cho từng nhóm dự án)
+    // Subnav items (Tiến độ cấp 3, Tiến độ thực tế, Triển khai thực tế, Góp ý thảo luận cho từng nhóm dự án)
     const subnavItems = this.container.querySelectorAll('.wan-subnav-item');
     subnavItems.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const parentGroup = btn.closest('.wan-subnav-group');
-        parentGroup?.querySelectorAll('.wan-subnav-item').forEach((b) => b.classList.toggle('active', b === btn));
-
         const subnav = (btn               ).dataset.subnav;
+        const parentGroup = btn.closest('.wan-subnav-group');
+
+        if (subnav === 'actual-progress') {
+          void this.toggleActualProgressMode();
+          return;
+        }
+
+        parentGroup?.querySelectorAll('.wan-subnav-item').forEach((b) => {
+          if ((b               ).dataset.subnav !== 'actual-progress') {
+            b.classList.toggle('active', b === btn);
+          } else {
+            b.classList.toggle('active', this.actualProgressMode);
+          }
+        });
+
         if (subnav === 'progress-tier3') {
           this.ganttModal.open('BQLDA');
         } else if (subnav === 'deployment') {
@@ -802,13 +836,17 @@ export class WanApp {
         } else if (subnav === 'discussion') {
           this.showToast('Kênh góp ý thảo luận dự án mạng WAN đang mở.');
         } else if (subnav === 'atantt-progress') {
-          this.showToast('Dự án An toàn an ninh thông tin: Bảng tiến độ đang được BQLDA đồng bộ.');
+          this.showToast('Dự án An toàn an ninh thông tin: Tiến độ cấp 3 đang được BQLDA đồng bộ.');
+        } else if (subnav === 'atantt-actual-progress') {
+          this.showToast('Dự án An toàn an ninh thông tin: Tiến độ thực tế đang được BQLDA đồng bộ.');
         } else if (subnav === 'atantt-deployment') {
           this.atttReport.open();
         } else if (subnav === 'atantt-discussion') {
           this.showToast('Kênh góp ý thảo luận dự án An toàn an ninh thông tin.');
         } else if (subnav === 'rmcc-progress') {
-          this.showToast('Dự án Trung tâm RMCC: Bảng tiến độ đang được BQLDA đồng bộ.');
+          this.showToast('Dự án Trung tâm RMCC: Tiến độ cấp 3 đang được BQLDA đồng bộ.');
+        } else if (subnav === 'rmcc-actual-progress') {
+          this.showToast('Dự án Trung tâm RMCC: Tiến độ thực tế đang được BQLDA đồng bộ.');
         } else if (subnav === 'rmcc-deployment') {
           this.rmccReport.open();
         } else if (subnav === 'rmcc-discussion') {
@@ -827,8 +865,8 @@ export class WanApp {
           project === 'atantt'
             ? 'Dự án An toàn an ninh thông tin'
             : project === 'rmcc'
-            ? 'Dự án Trung tâm RMCC'
-            : 'Dự án mạng WAN';
+              ? 'Dự án Trung tâm RMCC'
+              : 'Dự án mạng WAN';
 
         if (action === 'chutruong') {
           this.showToast(`${projName}: Đang cập nhật Chủ trương đầu tư.`);
@@ -1128,6 +1166,9 @@ export class WanApp {
       } else if (e.key === 'Escape') {
         this.selectElement(null);
         this.isolatedCategory = null;
+        if (this.actualProgressMode) {
+          this.setActualProgressMode(false);
+        }
         this.applyVisualState();
         this.renderSidebarContent();
       }
@@ -1469,6 +1510,303 @@ export class WanApp {
     }
   }
 
+          async refreshInforSchedule()                {
+    try {
+      let items        = [];
+      const res = await fetch('/api/infor', { headers: { 'Cache-Control': 'no-cache' } }).catch(() => null);
+      if (res && res.ok) {
+        items = await res.json();
+      } else {
+        const fallbackRes = await fetch('/data/infor.json', { headers: { 'Cache-Control': 'no-cache' } }).catch(() => null);
+        if (fallbackRes && fallbackRes.ok) {
+          items = await fallbackRes.json();
+        }
+      }
+      if (Array.isArray(items) && items.length > 0) {
+        const itemMap = new Map             ();
+        for (const it of items) {
+          if (it && it.id !== undefined) itemMap.set(String(it.id), it);
+        }
+        for (const v of this.vertices) {
+          const it = itemMap.get(String(v.id));
+          if (it) {
+            v.startDate = it.start !== undefined ? String(it.start || '') : '';
+            v.endDate = it.end !== undefined ? String(it.end || '') : '';
+          }
+        }
+      }
+    } catch {}
+  }
+
+          getTodayVnDisplay()         {
+    try {
+      return new Intl.DateTimeFormat('vi-VN', {
+        timeZone: 'Asia/Ho_Chi_Minh',
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric',
+      }).format(new Date());
+    } catch {
+      const now = new Date();
+      return `${String(now.getDate()).padStart(2, '0')}/${String(now.getMonth() + 1).padStart(2, '0')}/${now.getFullYear()}`;
+    }
+  }
+
+          formatDateVn(raw         )         {
+    if (!raw) return '';
+    const s = String(raw).trim();
+    const mYmd = s.match(/^(\d{4})[/-](\d{1,2})[/-](\d{1,2})/);
+    if (mYmd) {
+      return `${mYmd[3].padStart(2, '0')}/${mYmd[2].padStart(2, '0')}/${mYmd[1]}`;
+    }
+    return s;
+  }
+
+          parseScheduleTimestamp(raw                    , isEnd         )                {
+    if (!raw) return null;
+    const s = String(raw).trim();
+    if (!s) return null;
+
+    let y = 0;
+    let mo = 0;
+    let d = 0;
+    let hh                = null;
+    let mm = 0;
+    let ss = 0;
+
+    const mYmd = s.match(/^(\d{4})[/-](\d{1,2})[/-](\d{1,2})(?:[T\s]+(\d{1,2}):(\d{2})(?::(\d{2}))?)?/);
+    const mDmy = s.match(/^(\d{1,2})[/-](\d{1,2})[/-](\d{4})(?:[T\s]+(\d{1,2}):(\d{2})(?::(\d{2}))?)?/);
+
+    if (mYmd) {
+      y = parseInt(mYmd[1], 10);
+      mo = parseInt(mYmd[2], 10);
+      d = parseInt(mYmd[3], 10);
+      if (mYmd[4] !== undefined) {
+        hh = parseInt(mYmd[4], 10);
+        mm = parseInt(mYmd[5], 10);
+        ss = mYmd[6] !== undefined ? parseInt(mYmd[6], 10) : 0;
+      }
+    } else if (mDmy) {
+      d = parseInt(mDmy[1], 10);
+      mo = parseInt(mDmy[2], 10);
+      y = parseInt(mDmy[3], 10);
+      if (mDmy[4] !== undefined) {
+        hh = parseInt(mDmy[4], 10);
+        mm = parseInt(mDmy[5], 10);
+        ss = mDmy[6] !== undefined ? parseInt(mDmy[6], 10) : 0;
+      }
+    } else {
+      const parsed = Date.parse(s);
+      return Number.isNaN(parsed) ? null : parsed;
+    }
+
+    const pad = (n        ) => String(n).padStart(2, '0');
+    const timePart =
+      hh !== null
+        ? `${pad(hh)}:${pad(mm)}:${pad(ss)}${isEnd ? '.999' : '.000'}`
+        : isEnd
+          ? '23:59:59.999'
+          : '00:00:00.000';
+    const ts = Date.parse(`${y}-${pad(mo)}-${pad(d)}T${timePart}+07:00`);
+    return Number.isNaN(ts) ? null : ts;
+  }
+
+          isVertexInActualProgress(v           , nowTs        )          {
+    if (!v.startDate || !v.endDate) return false;
+    const startTs = this.parseScheduleTimestamp(v.startDate, false);
+    const endTs = this.parseScheduleTimestamp(v.endDate, true);
+    if (startTs === null || endTs === null) return false;
+    return startTs <= nowTs && nowTs <= endTs;
+  }
+
+          async toggleActualProgressMode()                {
+    if (this.actualProgressMode) {
+      this.setActualProgressMode(false);
+      this.showToast('Đã tắt chế độ hiển thị Tiến độ thực tế theo văn bản 824/CV-ENSO.');
+      return;
+    }
+
+    await this.refreshInforSchedule();
+    this.setActualProgressMode(true);
+  }
+
+          setActualProgressMode(enabled         )       {
+    this.actualProgressMode = enabled;
+    const btn = this.container.querySelector('#btn-wan-actual-progress');
+    if (btn) {
+      btn.classList.toggle('active', enabled);
+      btn.classList.toggle('is-live-progress', enabled);
+    }
+
+    if (enabled) {
+      this.recomputeActualProgress(true);
+    } else {
+      this.activeProgressIds.clear();
+      this.activeProgressNodes = [];
+      const bar = this.container.querySelector('#wan-actual-progress-bar');
+      if (bar) {
+        bar.classList.add('hidden');
+        bar.innerHTML = '';
+      }
+      this.applyVisualState();
+    }
+  }
+
+          recomputeActualProgress(autoFit         )       {
+    const nowTs = Date.now();
+    const matched              = [];
+    this.activeProgressIds.clear();
+
+    for (const v of this.vertices) {
+      if (this.isVertexInActualProgress(v, nowTs)) {
+        this.activeProgressIds.add(v.id);
+        matched.push(v);
+      }
+    }
+
+    this.activeProgressNodes = matched;
+    this.renderActualProgressBar();
+    this.applyVisualState();
+
+    const todayLabel = this.getTodayVnDisplay();
+    if (matched.length > 0) {
+      this.showToast(`Tiến độ thực tế theo văn bản 824/CV-ENSO (${todayLabel}): Có ${matched.length} nút đang triển khai (Start ≤ hôm nay ≤ End).`);
+      if (autoFit) {
+        this.fitToActiveProgressNodes();
+      }
+    } else {
+      this.showToast(`Tiến độ thực tế theo văn bản 824/CV-ENSO (${todayLabel}): Không có nút nào nằm trong khoảng Start – End.`);
+    }
+  }
+
+          renderActualProgressBar()       {
+    const bar = this.container.querySelector('#wan-actual-progress-bar')                      ;
+    if (!bar) return;
+
+    if (!this.actualProgressMode) {
+      bar.classList.add('hidden');
+      bar.innerHTML = '';
+      return;
+    }
+
+    bar.classList.remove('hidden');
+    const todayLabel = this.getTodayVnDisplay();
+    const nodes = this.activeProgressNodes;
+
+    const chipsHtml =
+      nodes.length > 0
+        ? nodes
+            .map((v) => {
+              const name = (v.plainText || CATEGORY_LABELS[v.category] || `Nút #${v.id}`)
+                .replace(/\s+/g, ' ')
+                .trim();
+              const rangeLabel = `${this.formatDateVn(v.startDate)} → ${this.formatDateVn(v.endDate)}`;
+              const isSelected = this.selectedId === v.id;
+              return `
+                <button
+                  class="wan-progress-node-chip ${isSelected ? 'active' : ''}"
+                  data-node-id="${escapeHtml(v.id)}"
+                  title="${escapeHtml(name)} (${escapeHtml(rangeLabel)})"
+                >
+                  <span class="wan-progress-node-dot"></span>
+                  <span class="wan-progress-node-name">${escapeHtml(name)}</span>
+                </button>
+              `;
+            })
+            .join('')
+        : `<span class="wan-progress-empty">Không có nút nào đang triển khai trong ngày ${escapeHtml(todayLabel)} (Start ≤ hôm nay ≤ End).</span>`;
+
+    bar.innerHTML = `
+      <div class="wan-progress-bar-meta">
+        <span class="wan-progress-live-dot"></span>
+        <span class="wan-progress-bar-title">Tiến độ thực tế theo văn bản 824/CV-ENSO (${escapeHtml(todayLabel)}):</span>
+        <span class="wan-progress-count-badge">${nodes.length} nút</span>
+      </div>
+      <div class="wan-progress-nodes-row" id="wan-progress-nodes-row">
+        ${chipsHtml}
+      </div>
+      <div class="wan-progress-bar-actions">
+        ${
+          nodes.length > 0
+            ? `<button class="wan-progress-action-btn" id="btn-progress-fit-all" title="Phóng tới toàn bộ các nút đang sáng">Xem tất cả</button>`
+            : ''
+        }
+        <button class="wan-progress-close-btn" id="btn-progress-close" title="Tắt chế độ Tiến độ thực tế (Esc)">&times;</button>
+      </div>
+    `;
+
+    bar.querySelectorAll('.wan-progress-node-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const nodeId = (chip               ).dataset.nodeId;
+        if (!nodeId) return;
+        this.selectElement(nodeId);
+        this.focusOnElement(nodeId);
+      });
+    });
+
+    bar.querySelector('#btn-progress-fit-all')?.addEventListener('click', () => {
+      this.fitToActiveProgressNodes();
+    });
+
+    bar.querySelector('#btn-progress-close')?.addEventListener('click', () => {
+      this.setActualProgressMode(false);
+    });
+  }
+
+          fitToActiveProgressNodes()       {
+    const nodes = this.activeProgressNodes;
+    if (nodes.length === 0) return;
+
+    let minX = Infinity;
+    let minY = Infinity;
+    let maxX = -Infinity;
+    let maxY = -Infinity;
+
+    for (const v of nodes) {
+      minX = Math.min(minX, v.x);
+      minY = Math.min(minY, v.y);
+      maxX = Math.max(maxX, v.x + v.width);
+      maxY = Math.max(maxY, v.y + v.height);
+    }
+
+    const pad = 320;
+    this.zoomToBounds(
+      {
+        x: Math.max(100, minX - pad),
+        y: Math.max(100, minY - pad),
+        w: Math.max(600, maxX - minX + pad * 2),
+        h: Math.max(450, maxY - minY + pad * 2),
+      },
+      true
+    );
+  }
+
+          updateMinimapProgressMarkers()       {
+    if (!this.minimapProgressLayer) return;
+    this.minimapProgressLayer.innerHTML = '';
+    if (!this.actualProgressMode || this.activeProgressNodes.length === 0) return;
+
+    const ns = 'http://www.w3.org/2000/svg';
+    for (const v of this.activeProgressNodes) {
+      const cx = v.x + v.width / 2;
+      const cy = v.y + v.height / 2;
+
+      const pulseRing = document.createElementNS(ns, 'circle');
+      pulseRing.setAttribute('cx', String(cx));
+      pulseRing.setAttribute('cy', String(cy));
+      pulseRing.setAttribute('r', '105');
+      pulseRing.setAttribute('class', 'wan-minimap-progress-ring');
+      this.minimapProgressLayer.appendChild(pulseRing);
+
+      const dot = document.createElementNS(ns, 'circle');
+      dot.setAttribute('cx', String(cx));
+      dot.setAttribute('cy', String(cy));
+      dot.setAttribute('r', '52');
+      dot.setAttribute('class', 'wan-minimap-progress-dot');
+      this.minimapProgressLayer.appendChild(dot);
+    }
+  }
+
           applyVisualState()       {
     // 1. Grid
     const gridEl = this.svgElement.querySelector('#wan-grid-overlay')                     ;
@@ -1486,8 +1824,9 @@ export class WanApp {
       lbl.style.display = this.showEdgeLabels ? 'block' : 'none';
     }
 
-    // 4. Category isolation, search query, and selection
+    // 4. Category isolation, search query, actual progress lighting, and selection
     const q = this.globalSearchQuery.toLowerCase();
+    const svgNs = 'http://www.w3.org/2000/svg';
 
     for (const [id, domEl] of this.elementDomMap.entries()) {
       const v = this.vertexMap.get(id);
@@ -1518,15 +1857,67 @@ export class WanApp {
         }
       }
 
-      domEl.classList.toggle('is-dimmed', isDimmed && !isSelected);
+      const isProgressActive = this.actualProgressMode && this.activeProgressIds.has(id);
+      const isProgressDimmed =
+        this.actualProgressMode &&
+        !isProgressActive &&
+        !isSelected &&
+        cat !== 'frame' &&
+        cat !== 'boundary' &&
+        cat !== 'legend';
+
+      domEl.classList.toggle('is-progress-active', isProgressActive);
+      domEl.classList.toggle('is-progress-dimmed', isProgressDimmed);
+
+      // Tạo / gỡ vòng sáng nổi bật trực tiếp trên các nút đang triển khai
+      const existingHalo = domEl.querySelector('.wan-progress-halo');
+      const existingBeacon = domEl.querySelector('.wan-progress-beacon');
+      if (isProgressActive && v) {
+        if (!existingHalo) {
+          const halo = document.createElementNS(svgNs, 'rect');
+          halo.setAttribute('class', 'wan-progress-halo');
+          halo.setAttribute('x', '-14');
+          halo.setAttribute('y', '-10');
+          halo.setAttribute('width', String(v.width + 28));
+          halo.setAttribute('height', String(v.height + 20));
+          halo.setAttribute('rx', '12');
+          halo.setAttribute('pointer-events', 'none');
+          domEl.insertBefore(halo, domEl.firstChild);
+        }
+        if (!existingBeacon) {
+          const beacon = document.createElementNS(svgNs, 'circle');
+          beacon.setAttribute('class', 'wan-progress-beacon');
+          beacon.setAttribute('cx', '-6');
+          beacon.setAttribute('cy', '-4');
+          beacon.setAttribute('r', '11');
+          beacon.setAttribute('pointer-events', 'none');
+          domEl.appendChild(beacon);
+        }
+        // Đưa nút đang sáng lên lớp trên cùng trong viewport để không bị che khuất
+        if (domEl.parentNode) {
+          domEl.parentNode.appendChild(domEl);
+        }
+      } else {
+        if (existingHalo) existingHalo.remove();
+        if (existingBeacon) existingBeacon.remove();
+      }
+
+      domEl.classList.toggle('is-dimmed', isDimmed && !isSelected && !isProgressActive);
       domEl.classList.toggle('is-highlighted', isHighlighted);
     }
+
+    this.updateMinimapProgressMarkers();
   }
 
           selectElement(id               )       {
     this.selectedId = id;
     this.applyVisualState();
     this.renderInspector();
+    if (this.actualProgressMode) {
+      this.container.querySelectorAll('.wan-progress-node-chip').forEach((chip) => {
+        chip.classList.toggle('active', (chip               ).dataset.nodeId === id);
+      });
+    }
     if (this.activeSidebarTab === 'stations') {
       this.renderSidebarContent();
     }
@@ -1594,26 +1985,24 @@ export class WanApp {
 
         <div class="wan-inspector-body">
           <div class="wan-prop-group">
-            ${
-              !isAuthed
-                ? `
+            ${!isAuthed
+          ? `
               <div class="wan-prop-row">
                 <span>Phân loại:</span>
                 <strong>${CATEGORY_LABELS[v.category] || v.category}</strong>
               </div>
-              ${
-                v.parameter
-                  ? `
+              ${v.parameter
+            ? `
                 <div class="wan-prop-row">
                   <span>Thông số KT:</span>
                   <strong style="color: #2563eb;">${v.parameter}</strong>
                 </div>
               `
-                  : ''
-              }
+            : ''
+          }
             `
-                : ''
-            }
+          : ''
+        }
             <div class="wan-prop-row">
               <span>Khu vực:</span>
               <strong>${REGION_LABELS[v.region]}</strong>
@@ -1626,12 +2015,22 @@ export class WanApp {
               <span>Kích thước (W &times; H):</span>
               <strong>${v.width} &times; ${v.height} px</strong>
             </div>
+            ${v.startDate || v.endDate
+          ? `
+              <div class="wan-prop-row">
+                <span>Tiến độ (Start – End):</span>
+                <strong style="color: ${this.isVertexInActualProgress(v, Date.now()) ? '#15803d' : '#475569'};">
+                  ${escapeHtml(this.formatDateVn(v.startDate) || '—')} &rarr; ${escapeHtml(this.formatDateVn(v.endDate) || '—')}
+                </strong>
+              </div>
+            `
+          : ''
+        }
           </div>
 
           <div class="wan-edit-section">
-            ${
-              isAuthed
-                ? `
+            ${isAuthed
+          ? `
               <div class="wan-auth-badge-admin">👑 Quyền: Quản trị viên (Được phép sửa)</div>
               <label class="wan-field">
                 <span>Nhãn hiển thị</span>
@@ -1641,9 +2040,9 @@ export class WanApp {
                 <span>Phân loại</span>
                 <select id="edit-v-category" class="wan-select">
                   ${Object.entries(CATEGORY_LABELS)
-                    .filter(([cat]) => !cat.startsWith('cable-') && cat !== 'frame')
-                    .map(([cat, label]) => `<option value="${cat}" ${v.category === cat ? 'selected' : ''}>${label}</option>`)
-                    .join('')}
+            .filter(([cat]) => !cat.startsWith('cable-') && cat !== 'frame')
+            .map(([cat, label]) => `<option value="${cat}" ${v.category === cat ? 'selected' : ''}>${label}</option>`)
+            .join('')}
                 </select>
               </label>
               <label class="wan-field">
@@ -1676,7 +2075,7 @@ export class WanApp {
                 <button id="btn-reset-edit" class="wan-tool-btn" title="Khôi phục thông tin gốc">Đặt lại</button>
               </div>
             `
-                : `
+          : `
               <div class="wan-auth-lock-card">
                 <div class="wan-auth-lock-title">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
@@ -1689,7 +2088,7 @@ export class WanApp {
                 <button id="btn-focus-selected" class="wan-tool-btn wan-btn-primary" style="width: 100%;">Phóng tới phần tử</button>
               </div>
             `
-            }
+        }
           </div>
 
           ${nearby.length > 0
@@ -1832,26 +2231,24 @@ export class WanApp {
 
         <div class="wan-inspector-body">
           <div class="wan-prop-group">
-            ${
-              !isAuthed
-                ? `
+            ${!isAuthed
+          ? `
               <div class="wan-prop-row">
                 <span>Đơn vị vận hành:</span>
                 <strong>${CATEGORY_LABELS[e.category] || e.category}</strong>
               </div>
-              ${
-                e.parameter
-                  ? `
+              ${e.parameter
+            ? `
                 <div class="wan-prop-row">
                   <span>Thông số KT:</span>
                   <strong style="color: #2563eb;">${e.parameter}</strong>
                 </div>
               `
-                  : ''
-              }
+            : ''
+          }
             `
-                : ''
-            }
+          : ''
+        }
             <div class="wan-prop-row">
               <span>Khu vực:</span>
               <strong>${REGION_LABELS[e.region]}</strong>
@@ -1871,9 +2268,8 @@ export class WanApp {
           </div>
 
           <div class="wan-edit-section">
-            ${
-              isAuthed
-                ? `
+            ${isAuthed
+          ? `
               <div class="wan-auth-badge-admin">👑 Quyền: Quản trị viên (Được phép sửa)</div>
               <label class="wan-field">
                 <span>Nhãn dung lượng / Tuyến cáp</span>
@@ -1883,9 +2279,9 @@ export class WanApp {
                 <span>Phân loại</span>
                 <select id="edit-e-category" class="wan-select">
                   ${Object.entries(CATEGORY_LABELS)
-                    .filter(([cat]) => cat.startsWith('cable-') || cat === 'other')
-                    .map(([cat, label]) => `<option value="${cat}" ${e.category === cat ? 'selected' : ''}>${label}</option>`)
-                    .join('')}
+            .filter(([cat]) => cat.startsWith('cable-') || cat === 'other')
+            .map(([cat, label]) => `<option value="${cat}" ${e.category === cat ? 'selected' : ''}>${label}</option>`)
+            .join('')}
                 </select>
               </label>
               <label class="wan-field">
@@ -1908,7 +2304,7 @@ export class WanApp {
                 <button id="btn-reset-edge-edit" class="wan-tool-btn" title="Khôi phục thông tin gốc">Đặt lại</button>
               </div>
             `
-                : `
+          : `
               <div class="wan-auth-lock-card">
                 <div class="wan-auth-lock-title">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
@@ -1921,7 +2317,7 @@ export class WanApp {
                 <button id="btn-focus-selected" class="wan-tool-btn wan-btn-primary" style="width: 100%;">Phóng tới tuyến cáp</button>
               </div>
             `
-            }
+        }
           </div>
         </div>
       `;

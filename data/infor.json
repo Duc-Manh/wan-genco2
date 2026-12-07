@@ -21,7 +21,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 2,
@@ -45,7 +47,9 @@
     "shape": "Khung viền",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 3,
@@ -69,7 +73,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 4,
@@ -93,7 +99,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 5,
@@ -117,7 +125,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 6,
@@ -141,7 +151,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-26"
   },
   {
     "stt": 7,
@@ -165,7 +177,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-20"
   },
   {
     "stt": 8,
@@ -189,7 +203,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-10",
+    "end": "2026-12-10"
   },
   {
     "stt": 9,
@@ -213,7 +229,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 10,
@@ -237,7 +255,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-04",
+    "end": "2026-12-08"
   },
   {
     "stt": 11,
@@ -261,7 +281,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-03",
+    "end": "2026-12-04"
   },
   {
     "stt": 12,
@@ -285,7 +307,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 13,
@@ -309,7 +333,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 14,
@@ -333,7 +359,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 15,
@@ -357,7 +385,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 16,
@@ -381,7 +411,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 17,
@@ -405,7 +437,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 18,
@@ -429,7 +463,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 19,
@@ -453,7 +489,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 20,
@@ -477,7 +515,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 21,
@@ -501,7 +541,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 22,
@@ -525,7 +567,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 23,
@@ -549,7 +593,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 24,
@@ -573,7 +619,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 25,
@@ -597,7 +645,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-10"
   },
   {
     "stt": 26,
@@ -621,7 +671,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-10",
+    "end": "2026-12-10"
   },
   {
     "stt": 27,
@@ -645,7 +697,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 28,
@@ -669,7 +723,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-18"
   },
   {
     "stt": 29,
@@ -693,7 +749,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 30,
@@ -717,7 +775,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 31,
@@ -741,7 +801,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 32,
@@ -765,7 +827,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 33,
@@ -789,7 +853,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 34,
@@ -813,7 +879,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 35,
@@ -837,7 +905,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 36,
@@ -861,7 +931,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 37,
@@ -885,7 +957,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 38,
@@ -909,7 +983,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-04",
+    "end": "2026-12-06"
   },
   {
     "stt": 39,
@@ -933,7 +1009,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 40,
@@ -957,7 +1035,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 41,
@@ -981,7 +1061,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-14"
   },
   {
     "stt": 42,
@@ -1005,7 +1087,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 43,
@@ -1029,7 +1113,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 44,
@@ -1053,7 +1139,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 45,
@@ -1077,7 +1165,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 46,
@@ -1101,7 +1191,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 47,
@@ -1125,7 +1217,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 48,
@@ -1149,7 +1243,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 49,
@@ -1173,7 +1269,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 50,
@@ -1197,7 +1295,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 51,
@@ -1221,7 +1321,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 52,
@@ -1245,7 +1347,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-15"
   },
   {
     "stt": 53,
@@ -1269,7 +1373,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 54,
@@ -1293,7 +1399,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 55,
@@ -1317,7 +1425,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-10"
   },
   {
     "stt": 56,
@@ -1341,7 +1451,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 57,
@@ -1365,7 +1477,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 58,
@@ -1389,7 +1503,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 59,
@@ -1413,7 +1529,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 60,
@@ -1437,7 +1555,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 61,
@@ -1461,7 +1581,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 62,
@@ -1485,7 +1607,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 63,
@@ -1509,7 +1633,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 64,
@@ -1533,7 +1659,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 65,
@@ -1557,7 +1685,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 66,
@@ -1581,7 +1711,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 67,
@@ -1605,7 +1737,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 68,
@@ -1629,7 +1763,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 69,
@@ -1653,7 +1789,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 70,
@@ -1677,7 +1815,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 71,
@@ -1701,7 +1841,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 72,
@@ -1725,7 +1867,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 73,
@@ -1749,7 +1893,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 74,
@@ -1773,7 +1919,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 75,
@@ -1797,7 +1945,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 76,
@@ -1821,7 +1971,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 77,
@@ -1845,7 +1997,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 78,
@@ -1869,7 +2023,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 79,
@@ -1893,7 +2049,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 80,
@@ -1917,7 +2075,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 81,
@@ -1941,7 +2101,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 82,
@@ -1965,7 +2127,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 83,
@@ -1989,7 +2153,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 84,
@@ -2013,7 +2179,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 85,
@@ -2037,7 +2205,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 86,
@@ -2061,7 +2231,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 87,
@@ -2085,7 +2257,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 88,
@@ -2109,7 +2283,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 89,
@@ -2133,7 +2309,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 90,
@@ -2157,7 +2335,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 91,
@@ -2181,7 +2361,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 92,
@@ -2205,7 +2387,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 93,
@@ -2229,7 +2413,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 94,
@@ -2253,7 +2439,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 95,
@@ -2277,7 +2465,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 96,
@@ -2301,7 +2491,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 97,
@@ -2325,7 +2517,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 98,
@@ -2349,7 +2543,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 99,
@@ -2373,7 +2569,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 100,
@@ -2397,7 +2595,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 101,
@@ -2421,7 +2621,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 102,
@@ -2445,7 +2647,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 103,
@@ -2469,7 +2673,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 104,
@@ -2493,7 +2699,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 105,
@@ -2517,7 +2725,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 106,
@@ -2541,7 +2751,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 107,
@@ -2565,7 +2777,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 108,
@@ -2589,7 +2803,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 109,
@@ -2613,7 +2829,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 110,
@@ -2637,7 +2855,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 111,
@@ -2661,7 +2881,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 112,
@@ -2685,7 +2907,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 113,
@@ -2709,7 +2933,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 114,
@@ -2733,7 +2959,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 115,
@@ -2757,7 +2985,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 116,
@@ -2781,7 +3011,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 117,
@@ -2805,7 +3037,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 118,
@@ -2829,7 +3063,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 119,
@@ -2853,7 +3089,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 120,
@@ -2877,7 +3115,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 121,
@@ -2901,7 +3141,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 122,
@@ -2925,7 +3167,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 123,
@@ -2949,7 +3193,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 124,
@@ -2973,7 +3219,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-04",
+    "end": "2026-12-08"
   },
   {
     "stt": 125,
@@ -2997,7 +3245,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 126,
@@ -3021,7 +3271,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 127,
@@ -3045,7 +3297,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 128,
@@ -3069,7 +3323,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 129,
@@ -3093,7 +3349,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 130,
@@ -3117,7 +3375,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 131,
@@ -3141,7 +3401,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 132,
@@ -3165,7 +3427,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 133,
@@ -3189,7 +3453,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 134,
@@ -3213,7 +3479,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 135,
@@ -3237,7 +3505,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 136,
@@ -3261,7 +3531,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 137,
@@ -3285,7 +3557,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 138,
@@ -3309,7 +3583,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 139,
@@ -3333,7 +3609,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 140,
@@ -3357,7 +3635,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 141,
@@ -3381,7 +3661,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 142,
@@ -3405,7 +3687,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 143,
@@ -3429,7 +3713,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 144,
@@ -3453,7 +3739,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-04",
+    "end": "2026-12-08"
   },
   {
     "stt": 145,
@@ -3477,7 +3765,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 146,
@@ -3501,7 +3791,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-04",
+    "end": "2026-12-08"
   },
   {
     "stt": 147,
@@ -3525,7 +3817,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 148,
@@ -3549,7 +3843,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 149,
@@ -3573,7 +3869,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 150,
@@ -3597,7 +3895,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-04",
+    "end": "2026-12-14"
   },
   {
     "stt": 151,
@@ -3621,7 +3921,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 152,
@@ -3645,7 +3947,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-04",
+    "end": "2026-12-22"
   },
   {
     "stt": 153,
@@ -3669,7 +3973,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-04",
+    "end": "2026-12-18"
   },
   {
     "stt": 154,
@@ -3693,7 +3999,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 155,
@@ -3717,7 +4025,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 156,
@@ -3741,7 +4051,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 157,
@@ -3765,7 +4077,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 158,
@@ -3789,7 +4103,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 159,
@@ -3813,7 +4129,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 160,
@@ -3837,7 +4155,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 161,
@@ -3861,7 +4181,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 162,
@@ -3885,7 +4207,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 163,
@@ -3909,7 +4233,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 164,
@@ -3933,7 +4259,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 165,
@@ -3957,7 +4285,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 166,
@@ -3981,7 +4311,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 167,
@@ -4005,7 +4337,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 168,
@@ -4029,7 +4363,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 169,
@@ -4053,7 +4389,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 170,
@@ -4077,7 +4415,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 171,
@@ -4101,7 +4441,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 172,
@@ -4125,7 +4467,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 173,
@@ -4149,7 +4493,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 174,
@@ -4173,7 +4519,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 175,
@@ -4197,7 +4545,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 176,
@@ -4221,7 +4571,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 177,
@@ -4245,7 +4597,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 178,
@@ -4269,7 +4623,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 179,
@@ -4293,7 +4649,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 180,
@@ -4317,7 +4675,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 181,
@@ -4341,7 +4701,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 182,
@@ -4365,7 +4727,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 183,
@@ -4389,7 +4753,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 184,
@@ -4413,7 +4779,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 185,
@@ -4437,7 +4805,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 186,
@@ -4461,7 +4831,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 187,
@@ -4485,7 +4857,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 188,
@@ -4509,7 +4883,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 189,
@@ -4533,7 +4909,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 190,
@@ -4557,7 +4935,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 191,
@@ -4581,7 +4961,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 192,
@@ -4605,7 +4987,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 193,
@@ -4629,7 +5013,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 194,
@@ -4653,7 +5039,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 195,
@@ -4677,7 +5065,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 196,
@@ -4701,7 +5091,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 197,
@@ -4725,7 +5117,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 198,
@@ -4749,7 +5143,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 199,
@@ -4773,7 +5169,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 200,
@@ -4797,7 +5195,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 201,
@@ -4821,7 +5221,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 202,
@@ -4845,7 +5247,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 203,
@@ -4869,7 +5273,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 204,
@@ -4893,7 +5299,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 205,
@@ -4917,7 +5325,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 206,
@@ -4941,7 +5351,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 207,
@@ -4965,7 +5377,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 208,
@@ -4989,7 +5403,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 209,
@@ -5013,7 +5429,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 210,
@@ -5037,7 +5455,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 211,
@@ -5061,7 +5481,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 212,
@@ -5085,7 +5507,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 213,
@@ -5109,7 +5533,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 214,
@@ -5133,7 +5559,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 215,
@@ -5157,7 +5585,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 216,
@@ -5181,7 +5611,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 217,
@@ -5205,7 +5637,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 218,
@@ -5229,7 +5663,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 219,
@@ -5253,7 +5689,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 220,
@@ -5277,7 +5715,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 221,
@@ -5301,7 +5741,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 222,
@@ -5325,7 +5767,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 223,
@@ -5349,7 +5793,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-17",
+    "end": "2026-12-21"
   },
   {
     "stt": 224,
@@ -5373,7 +5819,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 225,
@@ -5397,7 +5845,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 226,
@@ -5421,7 +5871,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 227,
@@ -5445,7 +5897,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 228,
@@ -5469,7 +5923,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 229,
@@ -5493,7 +5949,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 230,
@@ -5517,7 +5975,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 231,
@@ -5541,7 +6001,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 232,
@@ -5565,7 +6027,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 233,
@@ -5589,7 +6053,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 234,
@@ -5613,7 +6079,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 235,
@@ -5637,7 +6105,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 236,
@@ -5661,7 +6131,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 237,
@@ -5685,7 +6157,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 238,
@@ -5709,7 +6183,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 239,
@@ -5733,7 +6209,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 240,
@@ -5757,7 +6235,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-03",
+    "end": "2026-12-04"
   },
   {
     "stt": 241,
@@ -5781,7 +6261,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 242,
@@ -5805,7 +6287,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 243,
@@ -5829,7 +6313,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 244,
@@ -5853,7 +6339,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 245,
@@ -5877,7 +6365,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 246,
@@ -5901,7 +6391,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 247,
@@ -5925,7 +6417,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 248,
@@ -5949,7 +6443,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 249,
@@ -5973,7 +6469,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 250,
@@ -5997,7 +6495,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 251,
@@ -6021,7 +6521,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 252,
@@ -6045,7 +6547,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 253,
@@ -6069,7 +6573,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 254,
@@ -6093,7 +6599,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 255,
@@ -6117,7 +6625,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 256,
@@ -6141,7 +6651,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 257,
@@ -6165,7 +6677,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 258,
@@ -6189,7 +6703,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 259,
@@ -6213,7 +6729,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 260,
@@ -6237,7 +6755,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 261,
@@ -6261,7 +6781,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 262,
@@ -6285,7 +6807,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 263,
@@ -6309,7 +6833,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 264,
@@ -6333,7 +6859,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-17",
+    "end": "2026-12-21"
   },
   {
     "stt": 265,
@@ -6357,7 +6885,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 266,
@@ -6381,7 +6911,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 267,
@@ -6405,7 +6937,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 268,
@@ -6429,7 +6963,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 269,
@@ -6453,7 +6989,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 270,
@@ -6477,7 +7015,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 271,
@@ -6501,7 +7041,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 272,
@@ -6525,7 +7067,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 273,
@@ -6549,7 +7093,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 274,
@@ -6573,7 +7119,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 275,
@@ -6597,7 +7145,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 276,
@@ -6621,7 +7171,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 277,
@@ -6645,7 +7197,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 278,
@@ -6669,7 +7223,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 279,
@@ -6693,7 +7249,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 280,
@@ -6717,7 +7275,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 281,
@@ -6741,7 +7301,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 282,
@@ -6765,7 +7327,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 283,
@@ -6789,7 +7353,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 284,
@@ -6813,7 +7379,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 285,
@@ -6837,7 +7405,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 286,
@@ -6861,7 +7431,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 287,
@@ -6885,7 +7457,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 288,
@@ -6909,7 +7483,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 289,
@@ -6933,7 +7509,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 290,
@@ -6957,7 +7535,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 291,
@@ -6981,7 +7561,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 292,
@@ -7005,7 +7587,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 293,
@@ -7029,7 +7613,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 294,
@@ -7053,7 +7639,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 295,
@@ -7077,7 +7665,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 296,
@@ -7101,7 +7691,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 297,
@@ -7125,7 +7717,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 298,
@@ -7149,7 +7743,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 299,
@@ -7173,7 +7769,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 300,
@@ -7197,7 +7795,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 301,
@@ -7221,7 +7821,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 302,
@@ -7245,7 +7847,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 303,
@@ -7269,7 +7873,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 304,
@@ -7293,7 +7899,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 305,
@@ -7317,7 +7925,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 306,
@@ -7341,7 +7951,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 307,
@@ -7365,7 +7977,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 308,
@@ -7389,7 +8003,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 309,
@@ -7413,7 +8029,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 310,
@@ -7437,7 +8055,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 311,
@@ -7461,7 +8081,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 312,
@@ -7485,7 +8107,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 313,
@@ -7509,7 +8133,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 314,
@@ -7533,7 +8159,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 315,
@@ -7557,7 +8185,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 316,
@@ -7581,7 +8211,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 317,
@@ -7605,7 +8237,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 318,
@@ -7629,7 +8263,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 319,
@@ -7653,7 +8289,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 320,
@@ -7677,7 +8315,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 321,
@@ -7701,7 +8341,9 @@
     "shape": "Đám mây (Cloud)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 322,
@@ -7725,7 +8367,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 323,
@@ -7749,7 +8393,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 324,
@@ -7773,7 +8419,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 325,
@@ -7797,7 +8445,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 326,
@@ -7821,7 +8471,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 327,
@@ -7845,7 +8497,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 328,
@@ -7869,7 +8523,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 329,
@@ -7893,7 +8549,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 330,
@@ -7917,7 +8575,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 331,
@@ -7941,7 +8601,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 332,
@@ -7965,7 +8627,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 333,
@@ -7989,7 +8653,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 334,
@@ -8013,7 +8679,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-08"
   },
   {
     "stt": 335,
@@ -8037,7 +8705,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 336,
@@ -8061,7 +8731,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 337,
@@ -8085,7 +8757,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-14",
+    "end": "2026-12-17"
   },
   {
     "stt": 338,
@@ -8109,7 +8783,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 339,
@@ -8133,7 +8809,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 340,
@@ -8157,7 +8835,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 341,
@@ -8181,7 +8861,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 342,
@@ -8205,7 +8887,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 343,
@@ -8229,7 +8913,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "2026-12-08",
+    "end": "2026-12-17"
   },
   {
     "stt": 344,
@@ -8253,7 +8939,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 345,
@@ -8277,7 +8965,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 346,
@@ -8301,7 +8991,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 347,
@@ -8325,7 +9017,9 @@
     "shape": "Bát giác (Octagon)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 348,
@@ -8349,7 +9043,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 349,
@@ -8373,7 +9069,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 350,
@@ -8397,7 +9095,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 351,
@@ -8421,7 +9121,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 352,
@@ -8445,7 +9147,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 353,
@@ -8469,7 +9173,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 354,
@@ -8493,7 +9199,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 355,
@@ -8517,7 +9225,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 356,
@@ -8541,7 +9251,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 357,
@@ -8565,7 +9277,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 358,
@@ -8589,7 +9303,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 359,
@@ -8613,7 +9329,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 360,
@@ -8637,7 +9355,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 361,
@@ -8661,7 +9381,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 362,
@@ -8685,7 +9407,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 363,
@@ -8709,7 +9433,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 364,
@@ -8733,7 +9459,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 365,
@@ -8757,7 +9485,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 366,
@@ -8781,7 +9511,9 @@
     "shape": "Khung nét đứt",
     "hasTooltip": "Không",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 367,
@@ -8805,7 +9537,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 368,
@@ -8829,7 +9563,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 369,
@@ -8853,7 +9589,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 370,
@@ -8877,7 +9615,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 371,
@@ -8901,7 +9641,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 372,
@@ -8925,7 +9667,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 373,
@@ -8949,7 +9693,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 374,
@@ -8973,7 +9719,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 375,
@@ -8997,7 +9745,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 376,
@@ -9021,7 +9771,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 377,
@@ -9045,7 +9797,9 @@
     "shape": "Chữ nhật (Rect)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 378,
@@ -9069,7 +9823,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 379,
@@ -9093,7 +9849,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 380,
@@ -9117,7 +9875,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 381,
@@ -9141,7 +9901,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 382,
@@ -9165,7 +9927,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 383,
@@ -9189,7 +9953,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 384,
@@ -9213,7 +9979,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 385,
@@ -9237,7 +10005,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 386,
@@ -9261,7 +10031,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 387,
@@ -9285,7 +10057,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 388,
@@ -9309,7 +10083,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 389,
@@ -9333,7 +10109,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 390,
@@ -9357,7 +10135,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 391,
@@ -9381,7 +10161,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 392,
@@ -9405,7 +10187,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 393,
@@ -9429,7 +10213,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 394,
@@ -9453,7 +10239,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 395,
@@ -9477,7 +10265,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 396,
@@ -9501,7 +10291,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 397,
@@ -9525,7 +10317,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 398,
@@ -9549,7 +10343,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 399,
@@ -9573,7 +10369,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 400,
@@ -9597,7 +10395,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 401,
@@ -9621,7 +10421,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 402,
@@ -9645,7 +10447,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 403,
@@ -9669,7 +10473,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 404,
@@ -9693,7 +10499,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 405,
@@ -9717,7 +10525,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 406,
@@ -9741,7 +10551,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 407,
@@ -9765,7 +10577,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 408,
@@ -9789,7 +10603,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 409,
@@ -9813,7 +10629,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 410,
@@ -9837,7 +10655,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 411,
@@ -9861,7 +10681,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 412,
@@ -9885,7 +10707,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 413,
@@ -9909,7 +10733,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 414,
@@ -9933,7 +10759,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 415,
@@ -9957,7 +10785,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 416,
@@ -9981,7 +10811,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 417,
@@ -10005,7 +10837,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 418,
@@ -10029,7 +10863,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 419,
@@ -10053,7 +10889,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 420,
@@ -10077,7 +10915,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 421,
@@ -10101,7 +10941,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 422,
@@ -10125,7 +10967,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 423,
@@ -10149,7 +10993,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 424,
@@ -10173,7 +11019,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 425,
@@ -10197,7 +11045,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 426,
@@ -10221,7 +11071,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 427,
@@ -10245,7 +11097,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 428,
@@ -10269,7 +11123,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 429,
@@ -10293,7 +11149,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 430,
@@ -10317,7 +11175,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 431,
@@ -10341,7 +11201,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 432,
@@ -10365,7 +11227,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 433,
@@ -10389,7 +11253,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 434,
@@ -10413,7 +11279,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 435,
@@ -10437,7 +11305,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 436,
@@ -10461,7 +11331,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 437,
@@ -10485,7 +11357,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 438,
@@ -10509,7 +11383,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 439,
@@ -10533,7 +11409,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 440,
@@ -10557,7 +11435,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 441,
@@ -10581,7 +11461,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 442,
@@ -10605,7 +11487,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 443,
@@ -10629,7 +11513,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 444,
@@ -10653,7 +11539,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 445,
@@ -10677,7 +11565,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 446,
@@ -10701,7 +11591,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 447,
@@ -10725,7 +11617,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 448,
@@ -10749,7 +11643,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 449,
@@ -10773,7 +11669,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 450,
@@ -10797,7 +11695,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 451,
@@ -10821,7 +11721,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 452,
@@ -10845,7 +11747,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 453,
@@ -10869,7 +11773,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 454,
@@ -10893,7 +11799,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 455,
@@ -10917,7 +11825,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 456,
@@ -10941,7 +11851,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 457,
@@ -10965,7 +11877,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 458,
@@ -10989,7 +11903,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 459,
@@ -11013,7 +11929,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 460,
@@ -11037,7 +11955,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 461,
@@ -11061,7 +11981,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 462,
@@ -11085,7 +12007,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 463,
@@ -11109,7 +12033,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 464,
@@ -11133,7 +12059,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 465,
@@ -11157,7 +12085,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 466,
@@ -11181,7 +12111,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 467,
@@ -11205,7 +12137,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 468,
@@ -11229,7 +12163,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 469,
@@ -11253,7 +12189,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 470,
@@ -11277,7 +12215,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 471,
@@ -11301,7 +12241,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 472,
@@ -11325,7 +12267,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 473,
@@ -11349,7 +12293,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 474,
@@ -11373,7 +12319,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 475,
@@ -11397,7 +12345,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 476,
@@ -11421,7 +12371,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 477,
@@ -11445,7 +12397,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 478,
@@ -11469,7 +12423,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 479,
@@ -11493,7 +12449,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 480,
@@ -11517,7 +12475,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 481,
@@ -11541,7 +12501,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 482,
@@ -11565,7 +12527,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 483,
@@ -11589,7 +12553,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 484,
@@ -11613,7 +12579,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 485,
@@ -11637,7 +12605,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 486,
@@ -11661,7 +12631,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 487,
@@ -11685,7 +12657,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 488,
@@ -11709,7 +12683,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 489,
@@ -11733,7 +12709,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 490,
@@ -11757,7 +12735,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 491,
@@ -11781,7 +12761,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 492,
@@ -11805,7 +12787,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 493,
@@ -11829,7 +12813,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 494,
@@ -11853,7 +12839,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 495,
@@ -11877,7 +12865,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 496,
@@ -11901,7 +12891,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 497,
@@ -11925,7 +12917,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 498,
@@ -11949,7 +12943,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 499,
@@ -11973,7 +12969,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 500,
@@ -11997,7 +12995,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 501,
@@ -12021,7 +13021,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 502,
@@ -12045,7 +13047,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 503,
@@ -12069,7 +13073,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 504,
@@ -12093,7 +13099,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 505,
@@ -12117,7 +13125,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 506,
@@ -12141,7 +13151,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 507,
@@ -12165,7 +13177,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 508,
@@ -12189,7 +13203,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 509,
@@ -12213,7 +13229,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 510,
@@ -12237,7 +13255,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 511,
@@ -12261,7 +13281,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 512,
@@ -12285,7 +13307,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 513,
@@ -12309,7 +13333,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 514,
@@ -12333,7 +13359,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 515,
@@ -12357,7 +13385,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 516,
@@ -12381,7 +13411,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 517,
@@ -12405,7 +13437,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 518,
@@ -12429,7 +13463,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 519,
@@ -12453,7 +13489,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 520,
@@ -12477,7 +13515,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 521,
@@ -12501,7 +13541,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 522,
@@ -12525,7 +13567,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 523,
@@ -12549,7 +13593,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 524,
@@ -12573,7 +13619,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 525,
@@ -12597,7 +13645,9 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   },
   {
     "stt": 526,
@@ -12621,6 +13671,8 @@
     "shape": "Đường kết nối (Line)",
     "hasTooltip": "Có",
     "notes": "",
-    "parameter": ""
+    "parameter": "",
+    "start": "",
+    "end": ""
   }
 ]

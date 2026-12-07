@@ -2,13 +2,15 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { execFile } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
 import './build.ts';
 
 const ROOT_DIR = process.cwd();
 const PORT = Number(process.env.PORT || 3000);
 const DATA_FILE = path.join(ROOT_DIR, 'data', 'baocao.json');
 const INFOR_DATA_FILE = path.join(ROOT_DIR, 'data', 'infor.json');
+const INFOR_XLSX_FILE = path.join(ROOT_DIR, 'infor.xlsx');
+let lastSyncedInforXlsxMtime = 0;
 
 const ADMIN_HASH = process.env.WAN_ADMIN_HASH || '45b8778b307f91d4e32dd17b51b02f4b95ff5b7c10e66485b6275cdf294d3105';
 const SERVER_SECRET = process.env.WAN_SERVER_SECRET || 'evngenco2-wan-sec-2026-auth-sig';
@@ -135,7 +137,23 @@ function saveBaocaoAndSyncXlsx(items: any[], callback?: () => void) {
   }
 }
 
+function syncInforFromXlsxIfChanged(): void {
+  try {
+    if (!fs.existsSync(INFOR_XLSX_FILE)) return;
+    const xlsxMtime = fs.statSync(INFOR_XLSX_FILE).mtimeMs;
+    if (xlsxMtime === lastSyncedInforXlsxMtime) return;
+    const syncScript = path.join(ROOT_DIR, 'scripts', 'sync_infor_from_xlsx.py');
+    if (fs.existsSync(syncScript)) {
+      execFileSync('python3', [syncScript], { cwd: ROOT_DIR, stdio: 'pipe' });
+      lastSyncedInforXlsxMtime = xlsxMtime;
+    }
+  } catch (err) {
+    console.warn('Warning syncing infor.xlsx:', err);
+  }
+}
+
 function readInforJson(): any[] {
+  syncInforFromXlsxIfChanged();
   try {
     if (fs.existsSync(INFOR_DATA_FILE)) {
       return JSON.parse(fs.readFileSync(INFOR_DATA_FILE, 'utf-8'));
@@ -160,6 +178,13 @@ function saveInforAndSyncXlsx(items: any[], callback?: (err?: any) => void) {
       [path.join(ROOT_DIR, 'scripts', 'generate_infor_excel.py')],
       (err) => {
         if (err) console.error('Error updating infor.xlsx:', err);
+        else {
+          try {
+            if (fs.existsSync(INFOR_XLSX_FILE)) {
+              lastSyncedInforXlsxMtime = fs.statSync(INFOR_XLSX_FILE).mtimeMs;
+            }
+          } catch {}
+        }
         if (callback) callback(err);
       }
     );
@@ -402,6 +427,8 @@ const server = http.createServer((req, res) => {
               if (payload.x1 !== undefined) items[idx].x1 = payload.x1;
               if (payload.y1 !== undefined) items[idx].y1 = payload.y1;
               if (payload.notes !== undefined) items[idx].notes = payload.notes;
+              if (payload.start !== undefined) items[idx].start = String(payload.start);
+              if (payload.end !== undefined) items[idx].end = String(payload.end);
             }
           }
 
