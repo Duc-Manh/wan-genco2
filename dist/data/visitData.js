@@ -54,6 +54,12 @@ export const VISIT_UNITS              = [
     labelToday: 'CT TNHH MTV TĐ Trung Sơn truy cập hôm nay',
     labelTotal: 'Tổng số lượt CT TNHH MTV TĐ Trung Sơn truy cập',
   },
+  {
+    key: 'hachtoanphuthuoc',
+    name: 'Đơn vị hạch toán phụ thuộc',
+    labelToday: 'Đơn vị hạch toán phụ thuộc truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Đơn vị hạch toán phụ thuộc truy cập',
+  },
 ];
 
                                  

@@ -713,6 +713,12 @@ const VISIT_UNITS              = [
     labelToday: 'CT TNHH MTV TĐ Trung Sơn truy cập hôm nay',
     labelTotal: 'Tổng số lượt CT TNHH MTV TĐ Trung Sơn truy cập',
   },
+  {
+    key: 'hachtoanphuthuoc',
+    name: 'Đơn vị hạch toán phụ thuộc',
+    labelToday: 'Đơn vị hạch toán phụ thuộc truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Đơn vị hạch toán phụ thuộc truy cập',
+  },
 ];
 
                                  
@@ -2548,6 +2554,7 @@ const UNIT_CREDENTIALS                         = {
   'Công ty CP NĐ Phả Lại': '@2026!EVNGENCO2-6',
   'Công ty CP NĐ Hải Phòng': '@2026!EVNGENCO2-7',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn': '@2026!EVNGENCO2-8',
+  'Đơn vị hạch toán phụ thuộc': '@2026!EVNGENCO2-9',
 };
 class AuthManager {
           static failedAttempts = 0;
@@ -7311,6 +7318,7 @@ const LOGIN_UNITS = [
   'Công ty CP NĐ Phả Lại',
   'Công ty CP NĐ Hải Phòng',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn',
+  'Đơn vị hạch toán phụ thuộc',
 ];
 class LoginView {
           container             ;

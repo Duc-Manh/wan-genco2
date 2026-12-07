@@ -10,6 +10,7 @@ export const LOGIN_UNITS = [
   'Công ty CP NĐ Phả Lại',
   'Công ty CP NĐ Hải Phòng',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn',
+  'Đơn vị hạch toán phụ thuộc',
 ];
 
 export class LoginView {

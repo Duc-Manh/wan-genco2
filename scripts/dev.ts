@@ -15,7 +15,7 @@ let lastSyncedInforXlsxMtime = 0;
 const ADMIN_HASH = process.env.WAN_ADMIN_HASH || '45b8778b307f91d4e32dd17b51b02f4b95ff5b7c10e66485b6275cdf294d3105';
 const SERVER_SECRET = process.env.WAN_SERVER_SECRET || 'evngenco2-wan-sec-2026-auth-sig';
 
-// Danh sách mật khẩu xác thực 8 đơn vị EVNGENCO2
+// Danh sách mật khẩu xác thực 9 đơn vị EVNGENCO2
 const UNIT_PASSWORDS: Record<string, string> = {
   'Tổng công ty Phát điện 2': '@2026!EVNGENCO2-1',
   'Ban Quản lý dự án EVNGENCO2': '@2026!EVNGENCO2-2',
@@ -25,6 +25,7 @@ const UNIT_PASSWORDS: Record<string, string> = {
   'Công ty CP NĐ Phả Lại': '@2026!EVNGENCO2-6',
   'Công ty CP NĐ Hải Phòng': '@2026!EVNGENCO2-7',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn': '@2026!EVNGENCO2-8',
+  'Đơn vị hạch toán phụ thuộc': '@2026!EVNGENCO2-9',
 };
 
 // Brute-force protection
@@ -468,6 +469,7 @@ const server = http.createServer((req, res) => {
       haiphong: 0,
       phalai: 0,
       trungson: 0,
+      hachtoanphuthuoc: 0,
     });
 
     const visitsFile = path.join(ROOT_DIR, 'data', 'visits.json');
