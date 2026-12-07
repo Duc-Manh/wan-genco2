@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { verifyServerToken, checkAndSetCors } from './auth.js';
+import { verifyServerToken, getServerTokenUnit, READ_ONLY_REPORT_UNITS, checkAndSetCors } from './auth.js';
 import { kvGet, kvSet } from './kv.js';
 
 function parseTimeValue(timeStr) {
@@ -105,6 +105,13 @@ export default async function handler(req, res) {
   if (!isAuthorized) {
     return res.status(401).json({
       error: 'Từ chối truy cập (401 Unauthorized): Yêu cầu quyền Quản trị viên đã xác thực để chỉnh sửa.',
+    });
+  }
+
+  const tokenUnit = getServerTokenUnit(token);
+  if (READ_ONLY_REPORT_UNITS.has(tokenUnit)) {
+    return res.status(403).json({
+      error: 'Từ chối truy cập (403 Forbidden): Đơn vị này không có quyền nhập hoặc chỉnh sửa dữ liệu tại bảng Triển khai thực tế.',
     });
   }
 

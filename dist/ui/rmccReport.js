@@ -1,5 +1,5 @@
                                                                             
-import { ProjectReportStore, RMCC_SHEETS, getSheetForLoggedInUnit, isUnitMatchingSheet } from '../data/baocaoData.js';
+import { ProjectReportStore, RMCC_SHEETS, getSheetForLoggedInUnit, isUnitMatchingSheet, isReadOnlyReportUnit } from '../data/baocaoData.js';
 import { AuthManager } from './authWidget.js';
 
 function escapeRmccHtml(str     )         {
@@ -76,7 +76,8 @@ export class RmccReport {
     const items = ProjectReportStore.getItems('rmcc', this.activeSheet);
     const isAuthed = AuthManager.isAuthenticated();
     const loggedUnit = AuthManager.getLoggedInUnit();
-    const canAdd = isAuthed && isUnitMatchingSheet(loggedUnit, this.activeSheet);
+    const isReadOnlyUnit = isReadOnlyReportUnit(loggedUnit);
+    const canAdd = isAuthed && !isReadOnlyUnit && isUnitMatchingSheet(loggedUnit, this.activeSheet);
 
     let tableRowsHtml = '';
 
@@ -204,9 +205,9 @@ export class RmccReport {
             ${
               isAuthed
                 ? `
-              <div class="wan-deploy-role-pill authed" title="Đã đăng nhập: ${escapeRmccHtml(loggedUnit)}">
-                <span class="wan-deploy-dot" style="background:#38bdf8;"></span>
-                <span>${escapeRmccHtml(loggedUnit)}</span>
+              <div class="wan-deploy-role-pill ${isReadOnlyUnit ? 'readonly' : 'authed'}" title="${isReadOnlyUnit ? 'Tài khoản chỉ có quyền xem, không có quyền nhập/chỉnh sửa dữ liệu' : `Đã đăng nhập: ${escapeRmccHtml(loggedUnit)}`}">
+                ${isReadOnlyUnit ? '' : '<span class="wan-deploy-dot" style="background:#38bdf8;"></span>'}
+                <span>${escapeRmccHtml(loggedUnit)}${isReadOnlyUnit ? ' (Chỉ xem)' : ''}</span>
               </div>
               ${
                 canAdd
@@ -327,6 +328,7 @@ export class RmccReport {
 
     // Button Save New Row
     this.modalOverlay.querySelector('#rmcc-btn-save-new-row')?.addEventListener('click', () => {
+      if (!AuthManager.isAuthenticated() || isReadOnlyReportUnit(AuthManager.getLoggedInUnit()) || !isUnitMatchingSheet(AuthManager.getLoggedInUnit(), this.activeSheet)) return;
       const timeInput = this.modalOverlay?.querySelector('#rmcc-input-new-time')                           ;
       const contentInput = this.modalOverlay?.querySelector('#rmcc-input-new-content')                                                 ;
       const statusSelect = this.modalOverlay?.querySelector('#rmcc-select-new-status')                            ;
@@ -360,6 +362,7 @@ export class RmccReport {
     // Button Edit Row
     this.modalOverlay.querySelectorAll('.rmcc-btn-edit-row').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (!AuthManager.isAuthenticated() || isReadOnlyReportUnit(AuthManager.getLoggedInUnit()) || !isUnitMatchingSheet(AuthManager.getLoggedInUnit(), this.activeSheet)) return;
         const id = (btn               ).dataset.id;
         if (id) {
           this.editingId = id;
@@ -372,6 +375,7 @@ export class RmccReport {
     // Button Save Edit Row
     this.modalOverlay.querySelectorAll('.rmcc-btn-save-edit').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (!AuthManager.isAuthenticated() || isReadOnlyReportUnit(AuthManager.getLoggedInUnit()) || !isUnitMatchingSheet(AuthManager.getLoggedInUnit(), this.activeSheet)) return;
         const id = (btn               ).dataset.id;
         if (!id) return;
 
@@ -407,6 +411,7 @@ export class RmccReport {
     // Button Delete Row
     this.modalOverlay.querySelectorAll('.rmcc-btn-delete-row').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (!AuthManager.isAuthenticated() || isReadOnlyReportUnit(AuthManager.getLoggedInUnit()) || !isUnitMatchingSheet(AuthManager.getLoggedInUnit(), this.activeSheet)) return;
         const id = (btn               ).dataset.id;
         if (!id) return;
 

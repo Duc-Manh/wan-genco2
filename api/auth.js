@@ -26,6 +26,14 @@ export const UNIT_PASSWORDS = {
   'Công ty Thuỷ điện Quảng Trị': '@2026!EVNGENCO2-12',
 };
 
+// 4 đơn vị chỉ có quyền xem, không có quyền nhập/chỉnh sửa dữ liệu tại bảng Triển khai thực tế
+export const READ_ONLY_REPORT_UNITS = new Set([
+  'Công ty Thuỷ điện Sông Bung',
+  'Công ty Nhiệt điện Cần Thơ',
+  'Công ty Thuỷ điện An Khê KaNak',
+  'Công ty Thuỷ điện Quảng Trị',
+]);
+
 export function checkAndSetCors(req, res) {
   const origin = req.headers.origin || '';
   const allowedOrigins = [
@@ -71,6 +79,17 @@ export function verifyServerToken(token) {
     return crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(expectedSig));
   } catch {
     return false;
+  }
+}
+
+export function getServerTokenUnit(token) {
+  if (!verifyServerToken(token)) return '';
+  try {
+    const [payloadB64] = token.split('.');
+    const parsed = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf-8'));
+    return String(parsed?.unit || '').trim();
+  } catch {
+    return '';
   }
 }
 

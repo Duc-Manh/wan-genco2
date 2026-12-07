@@ -126,8 +126,22 @@ export function getSheetForLoggedInUnit(unitName: string, allowedSheets: Project
   return allowedSheets[0]?.id || 'ge2pmb';
 }
 
+export const READ_ONLY_REPORT_UNITS: ReadonlySet<string> = new Set([
+  'Công ty Thuỷ điện Sông Bung',
+  'Công ty Nhiệt điện Cần Thơ',
+  'Công ty Thuỷ điện An Khê KaNak',
+  'Công ty Thuỷ điện Quảng Trị',
+]);
+
+export function isReadOnlyReportUnit(unitName: string): boolean {
+  if (!unitName) return false;
+  return READ_ONLY_REPORT_UNITS.has(unitName.trim());
+}
+
 export function isUnitMatchingSheet(unitName: string, sheetId: string): boolean {
   if (!unitName) return false;
+  // 4 đơn vị chỉ có quyền xem, không có quyền nhập/chỉnh sửa dữ liệu bảng Triển khai thực tế
+  if (isReadOnlyReportUnit(unitName)) return false;
   // Tài khoản Tổng công ty Phát điện 2 là cấp điều hành cao nhất, quản lý toàn bộ các mục
   if (unitName === 'Tổng công ty Phát điện 2') return true;
   const mapping: Record<string, string> = {

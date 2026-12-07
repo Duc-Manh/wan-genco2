@@ -31,6 +31,13 @@ const UNIT_PASSWORDS: Record<string, string> = {
   'Công ty Thuỷ điện Quảng Trị': '@2026!EVNGENCO2-12',
 };
 
+const READ_ONLY_REPORT_UNITS = new Set([
+  'Công ty Thuỷ điện Sông Bung',
+  'Công ty Nhiệt điện Cần Thơ',
+  'Công ty Thuỷ điện An Khê KaNak',
+  'Công ty Thuỷ điện Quảng Trị',
+]);
+
 // Brute-force protection
 const attemptTracker = new Map();
 const MAX_ATTEMPTS = 3;
@@ -336,6 +343,19 @@ const server = http.createServer((req, res) => {
     if (!verifyToken(token)) {
       res.writeHead(401, { 'Content-Type': 'application/json' });
       res.end(JSON.stringify({ error: 'Yêu cầu quyền Quản trị viên để thực hiện thao tác.' }));
+      return;
+    }
+
+    // Chặn quyền nhập/chỉnh sửa dữ liệu Triển khai thực tế đối với 4 đơn vị chỉ xem
+    let tokenUnit = '';
+    try {
+      const [payloadB64] = token.split('.');
+      const parsed = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf-8'));
+      tokenUnit = String(parsed?.unit || '').trim();
+    } catch {}
+    if (READ_ONLY_REPORT_UNITS.has(tokenUnit)) {
+      res.writeHead(403, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ error: 'Đơn vị này không có quyền nhập hoặc chỉnh sửa dữ liệu tại bảng Triển khai thực tế.' }));
       return;
     }
 

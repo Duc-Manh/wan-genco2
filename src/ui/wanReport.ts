@@ -1,5 +1,5 @@
 import type { BaocaoItem, ProjectSheetConfig } from '../data/baocaoData.ts';
-import { ProjectReportStore, WAN_SHEETS, getSheetForLoggedInUnit, isUnitMatchingSheet } from '../data/baocaoData.ts';
+import { ProjectReportStore, WAN_SHEETS, getSheetForLoggedInUnit, isUnitMatchingSheet, isReadOnlyReportUnit } from '../data/baocaoData.ts';
 import { AuthManager } from './authWidget.ts';
 
 function escapeWanHtml(str: any): string {
@@ -89,7 +89,8 @@ export class WanReport {
     const items = ProjectReportStore.getItems('wan', this.activeSheet);
     const isAuthed = AuthManager.isAuthenticated();
     const loggedUnit = AuthManager.getLoggedInUnit();
-    const canAdd = isAuthed && isUnitMatchingSheet(loggedUnit, this.activeSheet);
+    const isReadOnlyUnit = isReadOnlyReportUnit(loggedUnit);
+    const canAdd = isAuthed && !isReadOnlyUnit && isUnitMatchingSheet(loggedUnit, this.activeSheet);
 
     let tableRowsHtml = '';
 
@@ -217,9 +218,9 @@ export class WanReport {
             ${
               isAuthed
                 ? `
-              <div class="wan-deploy-role-pill authed" title="Đã đăng nhập: ${escapeWanHtml(loggedUnit)}">
-                <span class="wan-deploy-dot"></span>
-                <span>${escapeWanHtml(loggedUnit)}</span>
+              <div class="wan-deploy-role-pill ${isReadOnlyUnit ? 'readonly' : 'authed'}" title="${isReadOnlyUnit ? 'Tài khoản chỉ có quyền xem, không có quyền nhập/chỉnh sửa dữ liệu' : `Đã đăng nhập: ${escapeWanHtml(loggedUnit)}`}">
+                ${isReadOnlyUnit ? '' : '<span class="wan-deploy-dot"></span>'}
+                <span>${escapeWanHtml(loggedUnit)}${isReadOnlyUnit ? ' (Chỉ xem)' : ''}</span>
               </div>
               ${
                 canAdd
@@ -340,6 +341,7 @@ export class WanReport {
 
     // Button Save New Row
     this.modalOverlay.querySelector('#wan-btn-save-new-row')?.addEventListener('click', async () => {
+      if (!AuthManager.isAuthenticated() || isReadOnlyReportUnit(AuthManager.getLoggedInUnit()) || !isUnitMatchingSheet(AuthManager.getLoggedInUnit(), this.activeSheet)) return;
       const timeInput = this.modalOverlay?.querySelector('#wan-input-new-time') as HTMLInputElement | null;
       const contentInput = this.modalOverlay?.querySelector('#wan-input-new-content') as HTMLTextAreaElement | HTMLInputElement | null;
       const statusSelect = this.modalOverlay?.querySelector('#wan-select-new-status') as HTMLSelectElement | null;
@@ -376,6 +378,7 @@ export class WanReport {
     // Button Edit Row
     this.modalOverlay.querySelectorAll('.wan-btn-edit-row').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (!AuthManager.isAuthenticated() || isReadOnlyReportUnit(AuthManager.getLoggedInUnit()) || !isUnitMatchingSheet(AuthManager.getLoggedInUnit(), this.activeSheet)) return;
         const id = (btn as HTMLElement).dataset.id;
         if (id) {
           this.editingId = id;
@@ -388,6 +391,7 @@ export class WanReport {
     // Button Save Edit Row
     this.modalOverlay.querySelectorAll('.wan-btn-save-edit').forEach((btn) => {
       btn.addEventListener('click', async () => {
+        if (!AuthManager.isAuthenticated() || isReadOnlyReportUnit(AuthManager.getLoggedInUnit()) || !isUnitMatchingSheet(AuthManager.getLoggedInUnit(), this.activeSheet)) return;
         const id = (btn as HTMLElement).dataset.id;
         if (!id) return;
 
@@ -426,6 +430,7 @@ export class WanReport {
     // Button Delete Row
     this.modalOverlay.querySelectorAll('.wan-btn-delete-row').forEach((btn) => {
       btn.addEventListener('click', async () => {
+        if (!AuthManager.isAuthenticated() || isReadOnlyReportUnit(AuthManager.getLoggedInUnit()) || !isUnitMatchingSheet(AuthManager.getLoggedInUnit(), this.activeSheet)) return;
         const id = (btn as HTMLElement).dataset.id;
         if (!id) return;
 
