@@ -55,10 +55,28 @@ export const VISIT_UNITS: VisitUnit[] = [
     labelTotal: 'Tổng số lượt CT TNHH MTV TĐ Trung Sơn truy cập',
   },
   {
-    key: 'hachtoanphuthuoc',
-    name: 'Đơn vị hạch toán phụ thuộc',
-    labelToday: 'Đơn vị hạch toán phụ thuộc truy cập hôm nay',
-    labelTotal: 'Tổng số lượt Đơn vị hạch toán phụ thuộc truy cập',
+    key: 'songbung',
+    name: 'Công ty Thuỷ điện Sông Bung',
+    labelToday: 'Công ty TĐ Sông Bung truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ Sông Bung truy cập',
+  },
+  {
+    key: 'cantho',
+    name: 'Công ty Nhiệt điện Cần Thơ',
+    labelToday: 'Công ty NĐ Cần Thơ truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty NĐ Cần Thơ truy cập',
+  },
+  {
+    key: 'ankhekanak',
+    name: 'Công ty Thuỷ điện An Khê KaNak',
+    labelToday: 'Công ty TĐ An Khê KaNak truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ An Khê KaNak truy cập',
+  },
+  {
+    key: 'quangtri',
+    name: 'Công ty Thuỷ điện Quảng Trị',
+    labelToday: 'Công ty TĐ Quảng Trị truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ Quảng Trị truy cập',
   },
 ];
 

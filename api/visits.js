@@ -23,7 +23,10 @@ function createEmptyMap() {
     haiphong: 0,
     phalai: 0,
     trungson: 0,
-    hachtoanphuthuoc: 0,
+    songbung: 0,
+    cantho: 0,
+    ankhekanak: 0,
+    quangtri: 0,
   };
 }
 

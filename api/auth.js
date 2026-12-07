@@ -10,7 +10,7 @@ const attemptTracker = new Map();
 const ADMIN_HASH = process.env.WAN_ADMIN_HASH || '45b8778b307f91d4e32dd17b51b02f4b95ff5b7c10e66485b6275cdf294d3105';
 const SERVER_SECRET = process.env.WAN_SERVER_SECRET || 'evngenco2-wan-sec-2026-auth-sig';
 
-// Danh sách mật khẩu xác thực 9 đơn vị EVNGENCO2
+// Danh sách mật khẩu xác thực 12 đơn vị EVNGENCO2
 export const UNIT_PASSWORDS = {
   'Tổng công ty Phát điện 2': '@2026!EVNGENCO2-1',
   'Ban Quản lý dự án EVNGENCO2': '@2026!EVNGENCO2-2',
@@ -20,7 +20,10 @@ export const UNIT_PASSWORDS = {
   'Công ty CP NĐ Phả Lại': '@2026!EVNGENCO2-6',
   'Công ty CP NĐ Hải Phòng': '@2026!EVNGENCO2-7',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn': '@2026!EVNGENCO2-8',
-  'Đơn vị hạch toán phụ thuộc': '@2026!EVNGENCO2-9',
+  'Công ty Thuỷ điện Sông Bung': '@2026!EVNGENCO2-9',
+  'Công ty Nhiệt điện Cần Thơ': '@2026!EVNGENCO2-10',
+  'Công ty Thuỷ điện An Khê KaNak': '@2026!EVNGENCO2-11',
+  'Công ty Thuỷ điện Quảng Trị': '@2026!EVNGENCO2-12',
 };
 
 export function checkAndSetCors(req, res) {

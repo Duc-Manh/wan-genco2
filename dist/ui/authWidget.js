@@ -9,7 +9,10 @@ export const UNIT_CREDENTIALS                         = {
   'Công ty CP NĐ Phả Lại': '@2026!EVNGENCO2-6',
   'Công ty CP NĐ Hải Phòng': '@2026!EVNGENCO2-7',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn': '@2026!EVNGENCO2-8',
-  'Đơn vị hạch toán phụ thuộc': '@2026!EVNGENCO2-9',
+  'Công ty Thuỷ điện Sông Bung': '@2026!EVNGENCO2-9',
+  'Công ty Nhiệt điện Cần Thơ': '@2026!EVNGENCO2-10',
+  'Công ty Thuỷ điện An Khê KaNak': '@2026!EVNGENCO2-11',
+  'Công ty Thuỷ điện Quảng Trị': '@2026!EVNGENCO2-12',
 };
 
                               

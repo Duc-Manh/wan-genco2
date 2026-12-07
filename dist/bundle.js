@@ -714,10 +714,28 @@ const VISIT_UNITS              = [
     labelTotal: 'Tổng số lượt CT TNHH MTV TĐ Trung Sơn truy cập',
   },
   {
-    key: 'hachtoanphuthuoc',
-    name: 'Đơn vị hạch toán phụ thuộc',
-    labelToday: 'Đơn vị hạch toán phụ thuộc truy cập hôm nay',
-    labelTotal: 'Tổng số lượt Đơn vị hạch toán phụ thuộc truy cập',
+    key: 'songbung',
+    name: 'Công ty Thuỷ điện Sông Bung',
+    labelToday: 'Công ty TĐ Sông Bung truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ Sông Bung truy cập',
+  },
+  {
+    key: 'cantho',
+    name: 'Công ty Nhiệt điện Cần Thơ',
+    labelToday: 'Công ty NĐ Cần Thơ truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty NĐ Cần Thơ truy cập',
+  },
+  {
+    key: 'ankhekanak',
+    name: 'Công ty Thuỷ điện An Khê KaNak',
+    labelToday: 'Công ty TĐ An Khê KaNak truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ An Khê KaNak truy cập',
+  },
+  {
+    key: 'quangtri',
+    name: 'Công ty Thuỷ điện Quảng Trị',
+    labelToday: 'Công ty TĐ Quảng Trị truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ Quảng Trị truy cập',
   },
 ];
 
@@ -2554,7 +2572,10 @@ const UNIT_CREDENTIALS                         = {
   'Công ty CP NĐ Phả Lại': '@2026!EVNGENCO2-6',
   'Công ty CP NĐ Hải Phòng': '@2026!EVNGENCO2-7',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn': '@2026!EVNGENCO2-8',
-  'Đơn vị hạch toán phụ thuộc': '@2026!EVNGENCO2-9',
+  'Công ty Thuỷ điện Sông Bung': '@2026!EVNGENCO2-9',
+  'Công ty Nhiệt điện Cần Thơ': '@2026!EVNGENCO2-10',
+  'Công ty Thuỷ điện An Khê KaNak': '@2026!EVNGENCO2-11',
+  'Công ty Thuỷ điện Quảng Trị': '@2026!EVNGENCO2-12',
 };
 class AuthManager {
           static failedAttempts = 0;
@@ -7318,7 +7339,10 @@ const LOGIN_UNITS = [
   'Công ty CP NĐ Phả Lại',
   'Công ty CP NĐ Hải Phòng',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn',
-  'Đơn vị hạch toán phụ thuộc',
+  'Công ty Thuỷ điện Sông Bung',
+  'Công ty Nhiệt điện Cần Thơ',
+  'Công ty Thuỷ điện An Khê KaNak',
+  'Công ty Thuỷ điện Quảng Trị',
 ];
 class LoginView {
           container             ;
