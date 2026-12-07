@@ -749,6 +749,30 @@ const VISIT_UNITS              = [
     labelToday: 'Công ty TĐ Quảng Trị truy cập hôm nay',
     labelTotal: 'Tổng số lượt Công ty TĐ Quảng Trị truy cập',
   },
+  {
+    key: 'songbung',
+    name: 'Công ty Thuỷ điện Sông Bung',
+    labelToday: 'Công ty TĐ Sông Bung truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ Sông Bung truy cập',
+  },
+  {
+    key: 'cantho',
+    name: 'Công ty Nhiệt điện Cần Thơ',
+    labelToday: 'Công ty NĐ Cần Thơ truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty NĐ Cần Thơ truy cập',
+  },
+  {
+    key: 'ankhekanak',
+    name: 'Công ty Thuỷ điện An Khê KaNak',
+    labelToday: 'Công ty TĐ An Khê KaNak truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ An Khê KaNak truy cập',
+  },
+  {
+    key: 'quangtri',
+    name: 'Công ty Thuỷ điện Quảng Trị',
+    labelToday: 'Công ty TĐ Quảng Trị truy cập hôm nay',
+    labelTotal: 'Tổng số lượt Công ty TĐ Quảng Trị truy cập',
+  },
 ];
 
                                  
@@ -852,7 +876,7 @@ class VisitStore {
         const parsed = JSON.parse(raw);
         stats = this.normalizeStats(parsed);
       }
-    } catch {}
+    } catch { }
 
     this.cachedStats = stats;
     return stats;
@@ -862,7 +886,7 @@ class VisitStore {
     try {
       this.cachedStats = stats;
       localStorage.setItem(VISIT_STORAGE_KEY, JSON.stringify(stats));
-    } catch {}
+    } catch { }
   }
 
          static async syncWithServer()                          {
@@ -881,7 +905,7 @@ class VisitStore {
           return synced;
         }
       }
-    } catch {}
+    } catch { }
     return this.getStats();
   }
 
@@ -925,8 +949,8 @@ class VisitStore {
             }
           }
         })
-        .catch(() => {});
-    } catch {}
+        .catch(() => { });
+    } catch { }
 
     return stats;
   }
@@ -1049,8 +1073,90 @@ class VisitStore {
         </div>
 
         <div class="wan-visit-popover-footer">
-          <span>Hệ thống giám sát tiến độ CNTT EVNGENCO2</span>
+          <span>Hệ thống giám sát tiến độ CNTT EVNGENCO2 • Nhấn để mở bảng chi tiết</span>
         </div>
+      </div>
+    `;
+  }
+
+         static renderModalBodyHtml()         {
+    const stats = this.getStats();
+    const todayTotal = this.getTodayTotal(stats);
+    const allTotal = this.getAllTimeTotal(stats);
+    const realtimeClock = this.getRealtimeClockString();
+
+    const rowsHtml = VISIT_UNITS.map((u, idx) => {
+      const todayCount = stats.today[u.key] || 0;
+      const totalCount = stats.total[u.key] || 0;
+      const pct = allTotal > 0 ? Math.round((totalCount / allTotal) * 100) : 0;
+      return `
+        <tr>
+          <td class="wan-vm-col-stt">${idx + 1}</td>
+          <td class="wan-vm-col-unit"><strong>${u.name}</strong></td>
+          <td class="wan-vm-col-today">
+            <span class="wan-vm-num today">${this.formatNumber(todayCount)}</span>
+          </td>
+          <td class="wan-vm-col-total">
+            <div class="wan-vm-total-cell">
+              <span class="wan-vm-num total">${this.formatNumber(totalCount)}</span>
+              <div class="wan-vm-bar-track" title="${pct}% tổng lượt truy cập">
+                <div class="wan-vm-bar-fill" style="width: ${pct}%;"></div>
+              </div>
+              <span class="wan-vm-pct">${pct}%</span>
+            </div>
+          </td>
+        </tr>
+      `;
+    }).join('');
+
+    return `
+      <div class="wan-visit-modal-clock-bar">
+        <div class="wan-visit-modal-clock-left">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <span>Thời gian thực:</span>
+          <strong id="wan-visit-modal-clock">${realtimeClock}</strong>
+        </div>
+        <span class="wan-visit-live-pill" title="Dữ liệu đồng bộ trực tuyến theo thời gian thực">
+          <span class="wan-visit-live-dot"></span>
+          <span>Trực tuyến</span>
+        </span>
+      </div>
+
+      <div class="wan-visit-modal-cards">
+        <div class="wan-visit-modal-card today">
+          <span class="wan-visit-modal-card-label">Số lượt truy cập hôm nay</span>
+          <span class="wan-visit-modal-card-val">${this.formatNumber(todayTotal)}</span>
+        </div>
+        <div class="wan-visit-modal-card total">
+          <span class="wan-visit-modal-card-label">Tổng số lượt truy cập toàn thời gian</span>
+          <span class="wan-visit-modal-card-val">${this.formatNumber(allTotal)}</span>
+        </div>
+      </div>
+
+      <div class="wan-visit-modal-table-wrap">
+        <table class="wan-visit-modal-table">
+          <thead>
+            <tr>
+              <th class="wan-vm-col-stt">STT</th>
+              <th class="wan-vm-col-unit">Đơn vị</th>
+              <th class="wan-vm-col-today">Truy cập hôm nay</th>
+              <th class="wan-vm-col-total">Tổng số lượt truy cập</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rowsHtml}
+          </tbody>
+          <tfoot>
+            <tr class="wan-vm-footer-row">
+              <td colspan="2"><strong>TỔNG CỘNG (${VISIT_UNITS.length} ĐƠN VỊ)</strong></td>
+              <td class="wan-vm-col-today"><strong class="wan-vm-num today">${this.formatNumber(todayTotal)}</strong></td>
+              <td class="wan-vm-col-total"><strong class="wan-vm-num total">${this.formatNumber(allTotal)}</strong></td>
+            </tr>
+          </tfoot>
+        </table>
       </div>
     `;
   }
@@ -6259,7 +6365,7 @@ class WanApp {
           }
         }
       }
-    } catch {}
+    } catch { }
   }
 
           getTodayVnDisplay()         {
@@ -6420,13 +6526,13 @@ class WanApp {
     const chipsHtml =
       nodes.length > 0
         ? nodes
-            .map((v) => {
-              const name = (v.plainText || CATEGORY_LABELS[v.category] || `Nút #${v.id}`)
-                .replace(/\s+/g, ' ')
-                .trim();
-              const rangeLabel = `${this.formatDateVn(v.startDate)} → ${this.formatDateVn(v.endDate)}`;
-              const isSelected = this.selectedId === v.id;
-              return `
+          .map((v) => {
+            const name = (v.plainText || CATEGORY_LABELS[v.category] || `Nút #${v.id}`)
+              .replace(/\s+/g, ' ')
+              .trim();
+            const rangeLabel = `${this.formatDateVn(v.startDate)} → ${this.formatDateVn(v.endDate)}`;
+            const isSelected = this.selectedId === v.id;
+            return `
                 <button
                   class="wan-progress-node-chip ${isSelected ? 'active' : ''}"
                   data-node-id="${escapeHtml(v.id)}"
@@ -6436,8 +6542,8 @@ class WanApp {
                   <span class="wan-progress-node-name">${escapeHtml(name)}</span>
                 </button>
               `;
-            })
-            .join('')
+          })
+          .join('')
         : `<span class="wan-progress-empty">Không có nút nào đang triển khai trong ngày ${escapeHtml(todayLabel)} (Start ≤ hôm nay ≤ End).</span>`;
 
     bar.innerHTML = `
@@ -6450,11 +6556,10 @@ class WanApp {
         ${chipsHtml}
       </div>
       <div class="wan-progress-bar-actions">
-        ${
-          nodes.length > 0
-            ? `<button class="wan-progress-action-btn" id="btn-progress-fit-all" title="Phóng tới toàn bộ các nút đang sáng">Xem tất cả</button>`
-            : ''
-        }
+        ${nodes.length > 0
+        ? `<button class="wan-progress-action-btn" id="btn-progress-fit-all" title="Phóng tới toàn bộ các nút đang sáng">Xem tất cả</button>`
+        : ''
+      }
         <button class="wan-progress-close-btn" id="btn-progress-close" title="Tắt chế độ Tiến độ thực tế (Esc)">&times;</button>
       </div>
     `;
@@ -7389,6 +7494,10 @@ const LOGIN_UNITS = [
   'Công ty CP NĐ Phả Lại',
   'Công ty CP NĐ Hải Phòng',
   'Công ty TNHH MTV Thuỷ điện Trung Sơn',
+  'Công ty Thuỷ điện Sông Bung',
+  'Công ty Nhiệt điện Cần Thơ',
+  'Công ty Thuỷ điện An Khê KaNak',
+  'Công ty Thuỷ điện Quảng Trị',
   'Công ty Thuỷ điện Sông Bung',
   'Công ty Nhiệt điện Cần Thơ',
   'Công ty Thuỷ điện An Khê KaNak',

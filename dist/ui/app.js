@@ -1535,7 +1535,7 @@ export class WanApp {
           }
         }
       }
-    } catch {}
+    } catch { }
   }
 
           getTodayVnDisplay()         {
@@ -1696,13 +1696,13 @@ export class WanApp {
     const chipsHtml =
       nodes.length > 0
         ? nodes
-            .map((v) => {
-              const name = (v.plainText || CATEGORY_LABELS[v.category] || `Nút #${v.id}`)
-                .replace(/\s+/g, ' ')
-                .trim();
-              const rangeLabel = `${this.formatDateVn(v.startDate)} → ${this.formatDateVn(v.endDate)}`;
-              const isSelected = this.selectedId === v.id;
-              return `
+          .map((v) => {
+            const name = (v.plainText || CATEGORY_LABELS[v.category] || `Nút #${v.id}`)
+              .replace(/\s+/g, ' ')
+              .trim();
+            const rangeLabel = `${this.formatDateVn(v.startDate)} → ${this.formatDateVn(v.endDate)}`;
+            const isSelected = this.selectedId === v.id;
+            return `
                 <button
                   class="wan-progress-node-chip ${isSelected ? 'active' : ''}"
                   data-node-id="${escapeHtml(v.id)}"
@@ -1712,8 +1712,8 @@ export class WanApp {
                   <span class="wan-progress-node-name">${escapeHtml(name)}</span>
                 </button>
               `;
-            })
-            .join('')
+          })
+          .join('')
         : `<span class="wan-progress-empty">Không có nút nào đang triển khai trong ngày ${escapeHtml(todayLabel)} (Start ≤ hôm nay ≤ End).</span>`;
 
     bar.innerHTML = `
@@ -1726,11 +1726,10 @@ export class WanApp {
         ${chipsHtml}
       </div>
       <div class="wan-progress-bar-actions">
-        ${
-          nodes.length > 0
-            ? `<button class="wan-progress-action-btn" id="btn-progress-fit-all" title="Phóng tới toàn bộ các nút đang sáng">Xem tất cả</button>`
-            : ''
-        }
+        ${nodes.length > 0
+        ? `<button class="wan-progress-action-btn" id="btn-progress-fit-all" title="Phóng tới toàn bộ các nút đang sáng">Xem tất cả</button>`
+        : ''
+      }
         <button class="wan-progress-close-btn" id="btn-progress-close" title="Tắt chế độ Tiến độ thực tế (Esc)">&times;</button>
       </div>
     `;

@@ -382,8 +382,90 @@ export class VisitStore {
         </div>
 
         <div class="wan-visit-popover-footer">
-          <span>Hệ thống giám sát tiến độ CNTT EVNGENCO2</span>
+          <span>Hệ thống giám sát tiến độ CNTT EVNGENCO2 • Nhấn để mở bảng chi tiết</span>
         </div>
+      </div>
+    `;
+  }
+
+  public static renderModalBodyHtml(): string {
+    const stats = this.getStats();
+    const todayTotal = this.getTodayTotal(stats);
+    const allTotal = this.getAllTimeTotal(stats);
+    const realtimeClock = this.getRealtimeClockString();
+
+    const rowsHtml = VISIT_UNITS.map((u, idx) => {
+      const todayCount = stats.today[u.key] || 0;
+      const totalCount = stats.total[u.key] || 0;
+      const pct = allTotal > 0 ? Math.round((totalCount / allTotal) * 100) : 0;
+      return `
+        <tr>
+          <td class="wan-vm-col-stt">${idx + 1}</td>
+          <td class="wan-vm-col-unit"><strong>${u.name}</strong></td>
+          <td class="wan-vm-col-today">
+            <span class="wan-vm-num today">${this.formatNumber(todayCount)}</span>
+          </td>
+          <td class="wan-vm-col-total">
+            <div class="wan-vm-total-cell">
+              <span class="wan-vm-num total">${this.formatNumber(totalCount)}</span>
+              <div class="wan-vm-bar-track" title="${pct}% tổng lượt truy cập">
+                <div class="wan-vm-bar-fill" style="width: ${pct}%;"></div>
+              </div>
+              <span class="wan-vm-pct">${pct}%</span>
+            </div>
+          </td>
+        </tr>
+      `;
+    }).join('');
+
+    return `
+      <div class="wan-visit-modal-clock-bar">
+        <div class="wan-visit-modal-clock-left">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <span>Thời gian thực:</span>
+          <strong id="wan-visit-modal-clock">${realtimeClock}</strong>
+        </div>
+        <span class="wan-visit-live-pill" title="Dữ liệu đồng bộ trực tuyến theo thời gian thực">
+          <span class="wan-visit-live-dot"></span>
+          <span>Trực tuyến</span>
+        </span>
+      </div>
+
+      <div class="wan-visit-modal-cards">
+        <div class="wan-visit-modal-card today">
+          <span class="wan-visit-modal-card-label">Số lượt truy cập hôm nay</span>
+          <span class="wan-visit-modal-card-val">${this.formatNumber(todayTotal)}</span>
+        </div>
+        <div class="wan-visit-modal-card total">
+          <span class="wan-visit-modal-card-label">Tổng số lượt truy cập toàn thời gian</span>
+          <span class="wan-visit-modal-card-val">${this.formatNumber(allTotal)}</span>
+        </div>
+      </div>
+
+      <div class="wan-visit-modal-table-wrap">
+        <table class="wan-visit-modal-table">
+          <thead>
+            <tr>
+              <th class="wan-vm-col-stt">STT</th>
+              <th class="wan-vm-col-unit">Đơn vị</th>
+              <th class="wan-vm-col-today">Truy cập hôm nay</th>
+              <th class="wan-vm-col-total">Tổng số lượt truy cập</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rowsHtml}
+          </tbody>
+          <tfoot>
+            <tr class="wan-vm-footer-row">
+              <td colspan="2"><strong>TỔNG CỘNG (${VISIT_UNITS.length} ĐƠN VỊ)</strong></td>
+              <td class="wan-vm-col-today"><strong class="wan-vm-num today">${this.formatNumber(todayTotal)}</strong></td>
+              <td class="wan-vm-col-total"><strong class="wan-vm-num total">${this.formatNumber(allTotal)}</strong></td>
+            </tr>
+          </tfoot>
+        </table>
       </div>
     `;
   }

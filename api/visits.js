@@ -27,6 +27,10 @@ function createEmptyMap() {
     cantho: 0,
     ankhekanak: 0,
     quangtri: 0,
+    songbung: 0,
+    cantho: 0,
+    ankhekanak: 0,
+    quangtri: 0,
   };
 }
 
@@ -50,7 +54,7 @@ async function getStats() {
         return rolledOver;
       }
     }
-  } catch {}
+  } catch { }
 
   if (!inMemoryStats) {
     inMemoryStats = {
@@ -91,7 +95,7 @@ export default async function handler(req, res) {
     inMemoryStats = stats;
     try {
       await kvSet('wan_visit_stats_real', stats);
-    } catch {}
+    } catch { }
 
     return res.status(200).json(stats);
   }

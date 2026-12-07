@@ -98,7 +98,7 @@ async function getIpTracker(clientIp) {
   try {
     const data = await kvGet(cacheKey);
     if (data && typeof data === 'object') return data;
-  } catch {}
+  } catch { }
   return attemptTracker.get(clientIp) || { count: 0, lockedUntil: 0 };
 }
 
@@ -107,7 +107,7 @@ async function saveIpTracker(clientIp, tracker) {
   attemptTracker.set(clientIp, tracker);
   try {
     await kvSet(cacheKey, tracker);
-  } catch {}
+  } catch { }
 }
 
 async function resetIpTracker(clientIp) {
@@ -115,7 +115,7 @@ async function resetIpTracker(clientIp) {
   attemptTracker.delete(clientIp);
   try {
     await kvSet(cacheKey, { count: 0, lockedUntil: 0 });
-  } catch {}
+  } catch { }
 }
 
 export default async function handler(req, res) {

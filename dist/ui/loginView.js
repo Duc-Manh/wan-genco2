@@ -14,6 +14,10 @@ export const LOGIN_UNITS = [
   'Công ty Nhiệt điện Cần Thơ',
   'Công ty Thuỷ điện An Khê KaNak',
   'Công ty Thuỷ điện Quảng Trị',
+  'Công ty Thuỷ điện Sông Bung',
+  'Công ty Nhiệt điện Cần Thơ',
+  'Công ty Thuỷ điện An Khê KaNak',
+  'Công ty Thuỷ điện Quảng Trị',
 ];
 
 export class LoginView {

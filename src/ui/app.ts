@@ -166,6 +166,7 @@ export class WanApp {
   private activeProgressIds = new Set<string>();
   private activeProgressNodes: WanVertex[] = [];
   private minimapProgressLayer: SVGGElement | null = null;
+  private visitModalOverlay: HTMLElement | null = null;
 
   private selectedId: string | null = null;
   private ganttModal!: GanttModal;
@@ -335,9 +336,14 @@ export class WanApp {
 
     // Cập nhật đồng hồ thời gian thực mỗi 1 giây
     setInterval(() => {
+      const nowStr = VisitStore.getRealtimeClockString();
       const clockEl = this.container.querySelector('#wan-visit-live-clock');
       if (clockEl) {
-        clockEl.textContent = VisitStore.getRealtimeClockString();
+        clockEl.textContent = nowStr;
+      }
+      const modalClockEl = this.visitModalOverlay?.querySelector('#wan-visit-modal-clock');
+      if (modalClockEl) {
+        modalClockEl.textContent = nowStr;
       }
     }, 1000);
 
@@ -353,6 +359,12 @@ export class WanApp {
       VisitStore.syncWithServer().then(() => {
         this.updateVisitUI();
       });
+    });
+
+    // Khi nhấn nút Lượt truy cập, mở bảng Thống kê lượt truy cập chi tiết
+    this.container.querySelector('#btn-visit-stats')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      this.openVisitStatsModal();
     });
 
     // Ghi nhận lượt truy cập của tài khoản đơn vị đăng nhập trong phiên làm việc
@@ -375,6 +387,89 @@ export class WanApp {
     if (badge) {
       badge.textContent = VisitStore.formatNumber(VisitStore.getTodayTotal());
     }
+    const modalBody = this.visitModalOverlay?.querySelector('#wan-visit-modal-body');
+    if (modalBody) {
+      modalBody.innerHTML = VisitStore.renderModalBodyHtml();
+    }
+  }
+
+  private openVisitStatsModal(): void {
+    if (!this.visitModalOverlay) {
+      const overlay = document.createElement('div');
+      overlay.className = 'wan-visit-modal-overlay';
+      overlay.id = 'wan-visit-modal-overlay';
+      overlay.innerHTML = `
+        <div class="wan-visit-modal" role="dialog" aria-modal="true" aria-labelledby="wan-visit-modal-title">
+          <div class="wan-visit-modal-header">
+            <div class="wan-visit-modal-title-group">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+              <div>
+                <h3 id="wan-visit-modal-title">BẢNG THỐNG KÊ LƯỢT TRUY CẬP</h3>
+                <span class="wan-visit-modal-subtitle">Hệ thống giám sát tiến độ CNTT EVNGENCO2</span>
+              </div>
+            </div>
+            <div class="wan-visit-modal-header-actions">
+              <button class="wan-visit-modal-refresh-btn" id="btn-refresh-visit-modal" title="Làm mới số liệu từ máy chủ">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="23 4 23 10 17 10"/>
+                  <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                </svg>
+                <span>Làm mới</span>
+              </button>
+              <button class="wan-visit-modal-close-btn" id="btn-close-visit-modal" title="Đóng bảng (Esc)">&times;</button>
+            </div>
+          </div>
+          <div class="wan-visit-modal-body" id="wan-visit-modal-body">
+            ${VisitStore.renderModalBodyHtml()}
+          </div>
+        </div>
+      `;
+
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) {
+          this.closeVisitStatsModal();
+        }
+      });
+
+      overlay.querySelector('#btn-close-visit-modal')?.addEventListener('click', () => {
+        this.closeVisitStatsModal();
+      });
+
+      overlay.querySelector('#btn-refresh-visit-modal')?.addEventListener('click', async () => {
+        await VisitStore.syncWithServer();
+        this.updateVisitUI();
+        this.showToast('Đã cập nhật số liệu lượt truy cập mới nhất.');
+      });
+
+      this.container.appendChild(overlay);
+      this.visitModalOverlay = overlay;
+    } else {
+      const modalBody = this.visitModalOverlay.querySelector('#wan-visit-modal-body');
+      if (modalBody) {
+        modalBody.innerHTML = VisitStore.renderModalBodyHtml();
+      }
+    }
+
+    requestAnimationFrame(() => {
+      this.visitModalOverlay?.classList.add('open');
+    });
+
+    VisitStore.syncWithServer().then(() => {
+      this.updateVisitUI();
+    });
+  }
+
+  private closeVisitStatsModal(): void {
+    if (!this.visitModalOverlay) return;
+    const overlay = this.visitModalOverlay;
+    overlay.classList.remove('open');
+    this.visitModalOverlay = null;
+    setTimeout(() => {
+      overlay.remove();
+    }, 180);
   }
 
   private rebuildLookupMaps(): void {
@@ -1164,6 +1259,10 @@ export class WanApp {
           y: rect.height / 2 - 1800,
         });
       } else if (e.key === 'Escape') {
+        if (this.visitModalOverlay) {
+          this.closeVisitStatsModal();
+          return;
+        }
         this.selectElement(null);
         this.isolatedCategory = null;
         if (this.actualProgressMode) {
@@ -1535,7 +1634,7 @@ export class WanApp {
           }
         }
       }
-    } catch {}
+    } catch { }
   }
 
   private getTodayVnDisplay(): string {
@@ -1696,13 +1795,13 @@ export class WanApp {
     const chipsHtml =
       nodes.length > 0
         ? nodes
-            .map((v) => {
-              const name = (v.plainText || CATEGORY_LABELS[v.category] || `Nút #${v.id}`)
-                .replace(/\s+/g, ' ')
-                .trim();
-              const rangeLabel = `${this.formatDateVn(v.startDate)} → ${this.formatDateVn(v.endDate)}`;
-              const isSelected = this.selectedId === v.id;
-              return `
+          .map((v) => {
+            const name = (v.plainText || CATEGORY_LABELS[v.category] || `Nút #${v.id}`)
+              .replace(/\s+/g, ' ')
+              .trim();
+            const rangeLabel = `${this.formatDateVn(v.startDate)} → ${this.formatDateVn(v.endDate)}`;
+            const isSelected = this.selectedId === v.id;
+            return `
                 <button
                   class="wan-progress-node-chip ${isSelected ? 'active' : ''}"
                   data-node-id="${escapeHtml(v.id)}"
@@ -1712,8 +1811,8 @@ export class WanApp {
                   <span class="wan-progress-node-name">${escapeHtml(name)}</span>
                 </button>
               `;
-            })
-            .join('')
+          })
+          .join('')
         : `<span class="wan-progress-empty">Không có nút nào đang triển khai trong ngày ${escapeHtml(todayLabel)} (Start ≤ hôm nay ≤ End).</span>`;
 
     bar.innerHTML = `
@@ -1726,11 +1825,10 @@ export class WanApp {
         ${chipsHtml}
       </div>
       <div class="wan-progress-bar-actions">
-        ${
-          nodes.length > 0
-            ? `<button class="wan-progress-action-btn" id="btn-progress-fit-all" title="Phóng tới toàn bộ các nút đang sáng">Xem tất cả</button>`
-            : ''
-        }
+        ${nodes.length > 0
+        ? `<button class="wan-progress-action-btn" id="btn-progress-fit-all" title="Phóng tới toàn bộ các nút đang sáng">Xem tất cả</button>`
+        : ''
+      }
         <button class="wan-progress-close-btn" id="btn-progress-close" title="Tắt chế độ Tiến độ thực tế (Esc)">&times;</button>
       </div>
     `;
@@ -2084,8 +2182,8 @@ export class WanApp {
                   <span>Chế độ chỉ xem (Khóa chỉnh sửa)</span>
                 </div>
                 ${isReadOnlyUser
-                  ? `<p class="wan-auth-lock-desc">Tài khoản <strong>${escapeHtml(loggedUnit)}</strong> chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.</p>`
-                  : `<p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa tên, phân loại, thông số kỹ thuật và màu sắc của phần tử này.</p>
+            ? `<p class="wan-auth-lock-desc">Tài khoản <strong>${escapeHtml(loggedUnit)}</strong> chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.</p>`
+            : `<p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa tên, phân loại, thông số kỹ thuật và màu sắc của phần tử này.</p>
                 <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>`}
               </div>
               <div class="wan-inspector-actions">
@@ -2317,8 +2415,8 @@ export class WanApp {
                   <span>Chế độ chỉ xem (Khóa chỉnh sửa)</span>
                 </div>
                 ${isReadOnlyUser
-                  ? `<p class="wan-auth-lock-desc">Tài khoản <strong>${escapeHtml(loggedUnit)}</strong> chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.</p>`
-                  : `<p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa nhãn, loại cáp, thông số kỹ thuật và màu sắc tuyến kết nối.</p>
+            ? `<p class="wan-auth-lock-desc">Tài khoản <strong>${escapeHtml(loggedUnit)}</strong> chỉ có quyền xem, không có quyền nhập hoặc chỉnh sửa dữ liệu.</p>`
+            : `<p class="wan-auth-lock-desc">Đăng nhập với <strong>Quyền: Quản trị viên</strong> để chỉnh sửa nhãn, loại cáp, thông số kỹ thuật và màu sắc tuyến kết nối.</p>
                 <button id="btn-prompt-login" class="wan-tool-btn wan-btn-primary" style="width: 100%; margin-top: 8px;">Đăng nhập Quản trị viên</button>`}
               </div>
               <div class="wan-inspector-actions">

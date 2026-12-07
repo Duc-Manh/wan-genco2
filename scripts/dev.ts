@@ -125,7 +125,7 @@ function readBaocaoJson(): any[] {
       const parsed = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
       return sortItemsDescending(parsed);
     }
-  } catch {}
+  } catch { }
   return [];
 }
 
@@ -172,7 +172,7 @@ function readInforJson(): any[] {
     if (fs.existsSync('/tmp/infor_data.json')) {
       return JSON.parse(fs.readFileSync('/tmp/infor_data.json', 'utf-8'));
     }
-  } catch {}
+  } catch { }
   return [];
 }
 
@@ -182,7 +182,7 @@ function saveInforAndSyncXlsx(items: any[], callback?: (err?: any) => void) {
     fs.writeFileSync(INFOR_DATA_FILE, JSON.stringify(items, null, 2), 'utf-8');
     const distData = path.join(ROOT_DIR, 'dist', 'data', 'infor.json');
     if (fs.existsSync(path.dirname(distData))) {
-      try { fs.copyFileSync(INFOR_DATA_FILE, distData); } catch {}
+      try { fs.copyFileSync(INFOR_DATA_FILE, distData); } catch { }
     }
     execFile(
       'python3',
@@ -194,7 +194,7 @@ function saveInforAndSyncXlsx(items: any[], callback?: (err?: any) => void) {
             if (fs.existsSync(INFOR_XLSX_FILE)) {
               lastSyncedInforXlsxMtime = fs.statSync(INFOR_XLSX_FILE).mtimeMs;
             }
-          } catch {}
+          } catch { }
         }
         if (callback) callback(err);
       }
@@ -352,7 +352,7 @@ const server = http.createServer((req, res) => {
       const [payloadB64] = token.split('.');
       const parsed = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf-8'));
       tokenUnit = String(parsed?.unit || '').trim();
-    } catch {}
+    } catch { }
     if (READ_ONLY_REPORT_UNITS.has(tokenUnit)) {
       res.writeHead(403, { 'Content-Type': 'application/json' });
       res.end(JSON.stringify({ error: 'Đơn vị này không có quyền nhập hoặc chỉnh sửa dữ liệu tại bảng Triển khai thực tế.' }));
@@ -535,7 +535,7 @@ const server = http.createServer((req, res) => {
           }
         }
       }
-    } catch {}
+    } catch { }
 
     if (req.method === 'GET') {
       res.writeHead(200, { 'Content-Type': 'application/json' });
@@ -555,7 +555,7 @@ const server = http.createServer((req, res) => {
           try {
             fs.mkdirSync(path.join(ROOT_DIR, 'data'), { recursive: true });
             fs.writeFileSync(visitsFile, JSON.stringify(visitData, null, 2), 'utf-8');
-          } catch {}
+          } catch { }
           res.writeHead(200, { 'Content-Type': 'application/json' });
           res.end(JSON.stringify(visitData));
         } catch {
